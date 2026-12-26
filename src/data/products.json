@@ -1,0 +1,189 @@
+[
+  {
+    "productId": "ja-sv9-single",
+    "packId": "ja-sv9-pack",
+    "containerType": "single-pack",
+    "packsPerContainer": 1,
+    "label": "Single Booster Pack (5 Cards)",
+    "virtualPrice": { "amount": 180, "currency": "JPY" }
+  },
+  {
+    "productId": "ja-sv9-box",
+    "packId": "ja-sv9-pack",
+    "containerType": "booster-box",
+    "packsPerContainer": 30,
+    "label": "Booster Box (30 Packs)",
+    "virtualPrice": { "amount": 5400, "currency": "JPY" },
+    "boxGuarantees": {
+      "source": "community-estimate",
+      "notes": "Community-observed Japanese SV 30-pack box distribution: 3 ARs, 1 SR/SAR/UR secret hit, ~4 RR, and ~8 Holo Rares per box via slot reservation without double-counting.",
+      "reservations": [
+        {
+          "slotId": "slot-uncommon-or-ar",
+          "guaranteedCountPerBox": 3,
+          "outcomes": [{ "rarity": "AR", "variant": "holo", "weight": 100 }],
+          "nonHitFallbackOutcomes": [{ "rarity": "U", "variant": "normal", "weight": 100 }]
+        },
+        {
+          "slotId": "slot-rare-hit",
+          "guaranteedCountPerBox": 1,
+          "outcomes": [
+            { "rarity": "SR", "variant": "holo", "weight": 72 },
+            { "rarity": "SAR", "variant": "holo", "weight": 20 },
+            { "rarity": "UR", "variant": "holo", "weight": 8 }
+          ],
+          "nonHitFallbackOutcomes": [
+            { "rarity": "U", "variant": "normal", "weight": 55 },
+            { "rarity": "R", "variant": "holo", "weight": 30 },
+            { "rarity": "RR", "variant": "holo", "weight": 15 }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "productId": "ja-sv9a-single",
+    "packId": "ja-sv9a-pack",
+    "containerType": "single-pack",
+    "packsPerContainer": 1,
+    "label": "Single Enhanced Pack (5 Cards)",
+    "virtualPrice": { "amount": 180, "currency": "JPY" }
+  },
+  {
+    "productId": "ja-sv9a-box",
+    "packId": "ja-sv9a-pack",
+    "containerType": "booster-box",
+    "packsPerContainer": 30,
+    "label": "Booster Box (30 Packs)",
+    "virtualPrice": { "amount": 5400, "currency": "JPY" },
+    "boxGuarantees": {
+      "source": "community-estimate",
+      "notes": "Community-observed Japanese SV enhanced 30-pack box distribution: 3 ARs, 1 SR/SAR/UR secret hit, ~4 RR, and ~8 Holo Rares per box via slot reservation without double-counting.",
+      "reservations": [
+        {
+          "slotId": "slot-uncommon-or-ar",
+          "guaranteedCountPerBox": 3,
+          "outcomes": [{ "rarity": "AR", "variant": "holo", "weight": 100 }],
+          "nonHitFallbackOutcomes": [{ "rarity": "U", "variant": "normal", "weight": 100 }]
+        },
+        {
+          "slotId": "slot-rare-hit",
+          "guaranteedCountPerBox": 1,
+          "outcomes": [
+            { "rarity": "SR", "variant": "holo", "weight": 72 },
+            { "rarity": "SAR", "variant": "holo", "weight": 20 },
+            { "rarity": "UR", "variant": "holo", "weight": 8 }
+          ],
+          "nonHitFallbackOutcomes": [
+            { "rarity": "U", "variant": "normal", "weight": 55 },
+            { "rarity": "R", "variant": "holo", "weight": 30 },
+            { "rarity": "RR", "variant": "holo", "weight": 15 }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "productId": "ja-sv2a-single",
+    "packId": "ja-sv2a-pack",
+    "containerType": "single-pack",
+    "packsPerContainer": 1,
+    "label": "Single Enhanced Pack (7 Cards)",
+    "virtualPrice": { "amount": 290, "currency": "JPY" }
+  },
+  {
+    "productId": "ja-sv2a-box",
+    "packId": "ja-sv2a-pack",
+    "containerType": "booster-box",
+    "packsPerContainer": 20,
+    "label": "Booster Box (20 Packs)",
+    "virtualPrice": { "amount": 5800, "currency": "JPY" },
+    "boxGuarantees": {
+      "source": "community-estimate",
+      "notes": "Community-observed Japanese SV2a 20-pack box distribution: 1 Master Ball Mirror, 3 ARs, and 1 SR/SAR/UR secret hit per box via slot reservation.",
+      "reservations": [
+        {
+          "slotId": "slot-ball-mirror",
+          "guaranteedCountPerBox": 1,
+          "outcomes": [
+            { "rarity": "C", "variant": "reverse_masterball", "weight": 43.1 },
+            { "rarity": "U", "variant": "reverse_masterball", "weight": 40.5 },
+            { "rarity": "R", "variant": "reverse_masterball", "weight": 16.4 }
+          ],
+          "nonHitFallbackOutcomes": [
+            { "rarity": "C", "variant": "reverse_pokeball", "weight": 43.1 },
+            { "rarity": "U", "variant": "reverse_pokeball", "weight": 40.5 },
+            { "rarity": "R", "variant": "reverse_pokeball", "weight": 16.4 }
+          ]
+        },
+        {
+          "slotId": "slot-uncommon-or-ar",
+          "guaranteedCountPerBox": 3,
+          "outcomes": [{ "rarity": "AR", "variant": "holo", "weight": 100 }],
+          "nonHitFallbackOutcomes": [{ "rarity": "U", "variant": "normal", "weight": 100 }]
+        },
+        {
+          "slotId": "slot-holo-hit",
+          "guaranteedCountPerBox": 1,
+          "outcomes": [
+            { "rarity": "SR", "variant": "holo", "weight": 62.5 },
+            { "rarity": "SAR", "variant": "holo", "weight": 25.0 },
+            { "rarity": "UR", "variant": "holo", "weight": 12.5 }
+          ],
+          "nonHitFallbackOutcomes": [
+            { "rarity": "R", "variant": "holo", "weight": 78.7 },
+            { "rarity": "RR", "variant": "holo", "weight": 21.3 }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "productId": "en-sv08-single",
+    "packId": "en-sv08-pack",
+    "containerType": "single-pack",
+    "packsPerContainer": 1,
+    "label": "Single Booster Pack (10 Game Cards)",
+    "virtualPrice": { "amount": 4.49, "currency": "USD" }
+  },
+  {
+    "productId": "en-sv08-box",
+    "packId": "en-sv08-pack",
+    "containerType": "booster-box",
+    "packsPerContainer": 36,
+    "label": "Booster Display Box (36 Packs)",
+    "virtualPrice": { "amount": 161.64, "currency": "USD" }
+  },
+  {
+    "productId": "en-sv08.5-single",
+    "packId": "en-sv08.5-pack",
+    "containerType": "single-pack",
+    "packsPerContainer": 1,
+    "label": "Single Booster Pack (10 Game Cards)",
+    "virtualPrice": { "amount": 4.49, "currency": "USD" }
+  },
+  {
+    "productId": "en-sv08.5-bundle",
+    "packId": "en-sv08.5-pack",
+    "containerType": "booster-bundle",
+    "packsPerContainer": 6,
+    "label": "Booster Bundle (6 Packs · Special Set)",
+    "virtualPrice": { "amount": 26.94, "currency": "USD" }
+  },
+  {
+    "productId": "en-sv03.5-single",
+    "packId": "en-sv03.5-pack",
+    "containerType": "single-pack",
+    "packsPerContainer": 1,
+    "label": "Single Booster Pack (10 Game Cards)",
+    "virtualPrice": { "amount": 4.49, "currency": "USD" }
+  },
+  {
+    "productId": "en-sv03.5-bundle",
+    "packId": "en-sv03.5-pack",
+    "containerType": "booster-bundle",
+    "packsPerContainer": 6,
+    "label": "Booster Bundle (6 Packs · Special Set)",
+    "virtualPrice": { "amount": 26.94, "currency": "USD" }
+  }
+]

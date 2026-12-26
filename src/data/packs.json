@@ -1,0 +1,68 @@
+[
+  {
+    "packId": "ja-sv9-pack",
+    "setId": "ja-sv9",
+    "language": "ja",
+    "packType": "standard-booster",
+    "gameCardsPerPack": 5,
+    "energyCardsPerPack": 0,
+    "codeCardsPerPack": 0,
+    "simulateEnergySlot": false,
+    "defaultRuleId": "ja-sv9-standard"
+  },
+  {
+    "packId": "ja-sv9a-pack",
+    "setId": "ja-sv9a",
+    "language": "ja",
+    "packType": "enhanced-booster",
+    "gameCardsPerPack": 5,
+    "energyCardsPerPack": 0,
+    "codeCardsPerPack": 0,
+    "simulateEnergySlot": false,
+    "defaultRuleId": "ja-sv9a-standard"
+  },
+  {
+    "packId": "ja-sv2a-pack",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "packType": "enhanced-booster",
+    "gameCardsPerPack": 7,
+    "energyCardsPerPack": 0,
+    "codeCardsPerPack": 0,
+    "simulateEnergySlot": false,
+    "defaultRuleId": "ja-sv2a-standard"
+  },
+  {
+    "packId": "en-sv08-pack",
+    "setId": "en-sv08",
+    "language": "en",
+    "packType": "standard-booster",
+    "gameCardsPerPack": 10,
+    "energyCardsPerPack": 1,
+    "codeCardsPerPack": 1,
+    "simulateEnergySlot": false,
+    "defaultRuleId": "en-sv08-standard"
+  },
+  {
+    "packId": "en-sv08.5-pack",
+    "setId": "en-sv08.5",
+    "language": "en",
+    "packType": "special-set",
+    "gameCardsPerPack": 10,
+    "energyCardsPerPack": 1,
+    "codeCardsPerPack": 1,
+    "simulateEnergySlot": false,
+    "defaultRuleId": "en-sv08.5-standard"
+  },
+  {
+    "packId": "en-sv03.5-pack",
+    "setId": "en-sv03.5",
+    "language": "en",
+    "packType": "special-set",
+    "gameCardsPerPack": 10,
+    "energyCardsPerPack": 1,
+    "codeCardsPerPack": 1,
+    "simulateEnergySlot": false,
+    "defaultRuleId": "en-sv03.5-standard"
+  }
+]

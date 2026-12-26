@@ -1,0 +1,43 @@
+{
+  "packRuleId": "ja-sv9-standard",
+  "packId": "ja-sv9-pack",
+  "mode": "standard",
+  "gameCardsPerPack": 5,
+  "specSource": "official-catalog",
+  "oddsSource": "community-estimate",
+  "oddsMeta": {
+    "sampleSize": 1000,
+    "updatedAt": "2026-12-21",
+    "notes": "Official 5-card Japanese SV booster structure paired with community-estimated per-pack odds (approx. 3 AR, 4–5 RR, and 1 SR/SAR/UR per 30-pack box). Not official published rates."
+  },
+  "slots": [
+    {
+      "slotId": "slot-common",
+      "count": 3,
+      "dedupeScope": "card-id",
+      "outcomes": [{ "rarity": "C", "variant": "normal", "weight": 100 }]
+    },
+    {
+      "slotId": "slot-uncommon-or-ar",
+      "count": 1,
+      "dedupeScope": "card-id",
+      "outcomes": [
+        { "rarity": "U", "variant": "normal", "weight": 90 },
+        { "rarity": "AR", "variant": "holo", "weight": 10 }
+      ]
+    },
+    {
+      "slotId": "slot-rare-hit",
+      "count": 1,
+      "dedupeScope": "card-id",
+      "outcomes": [
+        { "rarity": "U", "variant": "normal", "weight": 51.66 },
+        { "rarity": "R", "variant": "holo", "weight": 30.0 },
+        { "rarity": "RR", "variant": "holo", "weight": 15.0 },
+        { "rarity": "SR", "variant": "holo", "weight": 2.4 },
+        { "rarity": "SAR", "variant": "holo", "weight": 0.67 },
+        { "rarity": "UR", "variant": "holo", "weight": 0.27 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "packRuleId": "en-sv08-standard",
+  "packId": "en-sv08-pack",
+  "mode": "standard",
+  "gameCardsPerPack": 10,
+  "specSource": "official-catalog",
+  "oddsSource": "community-estimate",
+  "oddsMeta": {
+    "sampleSize": 1000,
+    "updatedAt": "2026-12-21",
+    "notes": "Official English Scarlet & Violet 10-game-card booster layout (Basic Energy & Code Card not simulated) paired with community-estimated Surging Sparks pull rates. Not official published rates."
+  },
+  "slots": [
+    {
+      "slotId": "slot-common",
+      "count": 4,
+      "dedupeScope": "card-id",
+      "outcomes": [{ "rarity": "C", "variant": "normal", "weight": 100 }]
+    },
+    {
+      "slotId": "slot-uncommon",
+      "count": 3,
+      "dedupeScope": "card-id",
+      "outcomes": [{ "rarity": "U", "variant": "normal", "weight": 100 }]
+    },
+    {
+      "slotId": "slot-reverse-1",
+      "count": 1,
+      "dedupeScope": "card-and-variant",
+      "outcomes": [
+        { "rarity": "C", "variant": "reverse", "weight": 50.0 },
+        { "rarity": "U", "variant": "reverse", "weight": 35.0 },
+        { "rarity": "R", "variant": "reverse", "weight": 10.0 },
+        { "rarity": "ACE", "variant": "holo", "weight": 5.0 }
+      ]
+    },
+    {
+      "slotId": "slot-reverse-2",
+      "count": 1,
+      "dedupeScope": "card-and-variant",
+      "outcomes": [
+        { "rarity": "C", "variant": "reverse", "weight": 48.0 },
+        { "rarity": "U", "variant": "reverse", "weight": 33.62 },
+        { "rarity": "R", "variant": "reverse", "weight": 9.0 },
+        { "rarity": "AR", "variant": "holo", "weight": 7.7 },
+        { "rarity": "SAR", "variant": "holo", "weight": 1.15 },
+        { "rarity": "UR", "variant": "holo", "weight": 0.53 }
+      ]
+    },
+    {
+      "slotId": "slot-holo-rare",
+      "count": 1,
+      "dedupeScope": "card-and-variant",
+      "outcomes": [
+        { "rarity": "R", "variant": "holo", "weight": 79.2 },
+        { "rarity": "RR", "variant": "holo", "weight": 14.5 },
+        { "rarity": "SR", "variant": "holo", "weight": 6.3 }
+      ]
+    }
+  ]
+}

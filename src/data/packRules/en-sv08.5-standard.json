@@ -1,0 +1,90 @@
+{
+  "packRuleId": "en-sv08.5-standard",
+  "packId": "en-sv08.5-pack",
+  "mode": "standard",
+  "gameCardsPerPack": 10,
+  "specSource": "official-catalog",
+  "oddsSource": "community-estimate",
+  "oddsMeta": {
+    "sampleSize": 1500,
+    "updatedAt": "2026-12-26",
+    "notes": "Official English Scarlet & Violet—Prismatic Evolutions 10-game-card layout (Basic Energy & Code Card not simulated; no AR rarity in this set) paired with community-estimated pull rates including Poké Ball / Master Ball mirrors and rare God Packs. Not official published rates."
+  },
+  "slots": [
+    {
+      "slotId": "slot-common",
+      "count": 4,
+      "dedupeScope": "card-id",
+      "outcomes": [{ "rarity": "C", "variant": "normal", "weight": 100 }]
+    },
+    {
+      "slotId": "slot-uncommon",
+      "count": 3,
+      "dedupeScope": "card-id",
+      "outcomes": [{ "rarity": "U", "variant": "normal", "weight": 100 }]
+    },
+    {
+      "slotId": "slot-reverse-1",
+      "count": 1,
+      "dedupeScope": "card-and-variant",
+      "outcomes": [
+        { "rarity": "C", "variant": "reverse", "weight": 27.14 },
+        { "rarity": "U", "variant": "reverse", "weight": 19.47 },
+        { "rarity": "R", "variant": "reverse", "weight": 12.39 },
+        { "rarity": "C", "variant": "reverse_pokeball", "weight": 14.72 },
+        { "rarity": "U", "variant": "reverse_pokeball", "weight": 10.56 },
+        { "rarity": "R", "variant": "reverse_pokeball", "weight": 6.72 },
+        { "rarity": "C", "variant": "reverse_masterball", "weight": 2.46 },
+        { "rarity": "U", "variant": "reverse_masterball", "weight": 0.97 },
+        { "rarity": "R", "variant": "reverse_masterball", "weight": 1.57 },
+        { "rarity": "ACE", "variant": "holo", "weight": 4.0 }
+      ]
+    },
+    {
+      "slotId": "slot-reverse-2",
+      "count": 1,
+      "dedupeScope": "card-and-variant",
+      "outcomes": [
+        { "rarity": "C", "variant": "reverse", "weight": 43.29 },
+        { "rarity": "U", "variant": "reverse", "weight": 31.05 },
+        { "rarity": "R", "variant": "reverse", "weight": 19.76 },
+        { "rarity": "C", "variant": "reverse_pokeball", "weight": 1.45 },
+        { "rarity": "U", "variant": "reverse_pokeball", "weight": 1.04 },
+        { "rarity": "R", "variant": "reverse_pokeball", "weight": 0.66 },
+        { "rarity": "SAR", "variant": "holo", "weight": 2.2 },
+        { "rarity": "UR", "variant": "holo", "weight": 0.55 }
+      ]
+    },
+    {
+      "slotId": "slot-holo-rare",
+      "count": 1,
+      "dedupeScope": "card-and-variant",
+      "outcomes": [
+        { "rarity": "R", "variant": "holo", "weight": 77.5 },
+        { "rarity": "RR", "variant": "holo", "weight": 18.5 },
+        { "rarity": "SR", "variant": "holo", "weight": 4.0 }
+      ]
+    }
+  ],
+  "godPack": {
+    "chance": 0.0005,
+    "slots": [
+      {
+        "slotId": "god-masterball",
+        "count": 1,
+        "dedupeScope": "card-id",
+        "outcomes": [
+          { "rarity": "C", "variant": "reverse_masterball", "weight": 50 },
+          { "rarity": "U", "variant": "reverse_masterball", "weight": 20 },
+          { "rarity": "R", "variant": "reverse_masterball", "weight": 30 }
+        ]
+      },
+      {
+        "slotId": "god-sar",
+        "count": 9,
+        "dedupeScope": "card-id",
+        "outcomes": [{ "rarity": "SAR", "variant": "holo", "weight": 100 }]
+      }
+    ]
+  }
+}

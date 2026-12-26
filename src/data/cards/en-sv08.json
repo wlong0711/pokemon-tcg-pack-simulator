@@ -1,0 +1,3947 @@
+[
+  {
+    "cardId": "en-sv08-001",
+    "sourceCardId": "sv08-001",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "001",
+    "name": "Exeggcute",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/001"
+  },
+  {
+    "cardId": "en-sv08-002",
+    "sourceCardId": "sv08-002",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "002",
+    "name": "Exeggcute",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/002"
+  },
+  {
+    "cardId": "en-sv08-003",
+    "sourceCardId": "sv08-003",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "003",
+    "name": "Exeggutor",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/003"
+  },
+  {
+    "cardId": "en-sv08-004",
+    "sourceCardId": "sv08-004",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "004",
+    "name": "Durant ex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/004"
+  },
+  {
+    "cardId": "en-sv08-005",
+    "sourceCardId": "sv08-005",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "005",
+    "name": "Scatterbug",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/005"
+  },
+  {
+    "cardId": "en-sv08-006",
+    "sourceCardId": "sv08-006",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "006",
+    "name": "Spewpa",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/006"
+  },
+  {
+    "cardId": "en-sv08-007",
+    "sourceCardId": "sv08-007",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "007",
+    "name": "Vivillon",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/007"
+  },
+  {
+    "cardId": "en-sv08-008",
+    "sourceCardId": "sv08-008",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "008",
+    "name": "Morelull",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/008"
+  },
+  {
+    "cardId": "en-sv08-009",
+    "sourceCardId": "sv08-009",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "009",
+    "name": "Shiinotic",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/009"
+  },
+  {
+    "cardId": "en-sv08-010",
+    "sourceCardId": "sv08-010",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "010",
+    "name": "Dhelmise",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/010"
+  },
+  {
+    "cardId": "en-sv08-011",
+    "sourceCardId": "sv08-011",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "011",
+    "name": "Zarude",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/011"
+  },
+  {
+    "cardId": "en-sv08-012",
+    "sourceCardId": "sv08-012",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "012",
+    "name": "Capsakid",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/012"
+  },
+  {
+    "cardId": "en-sv08-013",
+    "sourceCardId": "sv08-013",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "013",
+    "name": "Rellor",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/013"
+  },
+  {
+    "cardId": "en-sv08-014",
+    "sourceCardId": "sv08-014",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "014",
+    "name": "Rabsca",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/014"
+  },
+  {
+    "cardId": "en-sv08-015",
+    "sourceCardId": "sv08-015",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "015",
+    "name": "Wo-Chien",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/015"
+  },
+  {
+    "cardId": "en-sv08-016",
+    "sourceCardId": "sv08-016",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "016",
+    "name": "Vulpix",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/016"
+  },
+  {
+    "cardId": "en-sv08-017",
+    "sourceCardId": "sv08-017",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "017",
+    "name": "Ninetales",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/017"
+  },
+  {
+    "cardId": "en-sv08-018",
+    "sourceCardId": "sv08-018",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "018",
+    "name": "Paldean Tauros",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/018"
+  },
+  {
+    "cardId": "en-sv08-019",
+    "sourceCardId": "sv08-019",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "019",
+    "name": "Ho-Oh",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/019"
+  },
+  {
+    "cardId": "en-sv08-020",
+    "sourceCardId": "sv08-020",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "020",
+    "name": "Castform Sunny Form",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/020"
+  },
+  {
+    "cardId": "en-sv08-021",
+    "sourceCardId": "sv08-021",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "021",
+    "name": "Victini",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/021"
+  },
+  {
+    "cardId": "en-sv08-022",
+    "sourceCardId": "sv08-022",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "022",
+    "name": "Pansear",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/022"
+  },
+  {
+    "cardId": "en-sv08-023",
+    "sourceCardId": "sv08-023",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "023",
+    "name": "Simisear",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/023"
+  },
+  {
+    "cardId": "en-sv08-024",
+    "sourceCardId": "sv08-024",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "024",
+    "name": "Larvesta",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/024"
+  },
+  {
+    "cardId": "en-sv08-025",
+    "sourceCardId": "sv08-025",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "025",
+    "name": "Volcarona",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/025"
+  },
+  {
+    "cardId": "en-sv08-026",
+    "sourceCardId": "sv08-026",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "026",
+    "name": "Oricorio",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/026"
+  },
+  {
+    "cardId": "en-sv08-027",
+    "sourceCardId": "sv08-027",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "027",
+    "name": "Sizzlipede",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/027"
+  },
+  {
+    "cardId": "en-sv08-028",
+    "sourceCardId": "sv08-028",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "028",
+    "name": "Centiskorch",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/028"
+  },
+  {
+    "cardId": "en-sv08-029",
+    "sourceCardId": "sv08-029",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "029",
+    "name": "Fuecoco",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/029"
+  },
+  {
+    "cardId": "en-sv08-030",
+    "sourceCardId": "sv08-030",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "030",
+    "name": "Crocalor",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/030"
+  },
+  {
+    "cardId": "en-sv08-031",
+    "sourceCardId": "sv08-031",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "031",
+    "name": "Skeledirge",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/031"
+  },
+  {
+    "cardId": "en-sv08-032",
+    "sourceCardId": "sv08-032",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "032",
+    "name": "Charcadet",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/032"
+  },
+  {
+    "cardId": "en-sv08-033",
+    "sourceCardId": "sv08-033",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "033",
+    "name": "Charcadet",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/033"
+  },
+  {
+    "cardId": "en-sv08-034",
+    "sourceCardId": "sv08-034",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "034",
+    "name": "Armarouge",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/034"
+  },
+  {
+    "cardId": "en-sv08-035",
+    "sourceCardId": "sv08-035",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "035",
+    "name": "Ceruledge",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/035"
+  },
+  {
+    "cardId": "en-sv08-036",
+    "sourceCardId": "sv08-036",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "036",
+    "name": "Ceruledge ex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/036"
+  },
+  {
+    "cardId": "en-sv08-037",
+    "sourceCardId": "sv08-037",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "037",
+    "name": "Scovillain ex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/037"
+  },
+  {
+    "cardId": "en-sv08-038",
+    "sourceCardId": "sv08-038",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "038",
+    "name": "Gouging Fire",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/038"
+  },
+  {
+    "cardId": "en-sv08-039",
+    "sourceCardId": "sv08-039",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "039",
+    "name": "Paldean Tauros",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/039"
+  },
+  {
+    "cardId": "en-sv08-040",
+    "sourceCardId": "sv08-040",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "040",
+    "name": "Mantine",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/040"
+  },
+  {
+    "cardId": "en-sv08-041",
+    "sourceCardId": "sv08-041",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "041",
+    "name": "Feebas",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/041"
+  },
+  {
+    "cardId": "en-sv08-042",
+    "sourceCardId": "sv08-042",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "042",
+    "name": "Milotic ex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/042"
+  },
+  {
+    "cardId": "en-sv08-043",
+    "sourceCardId": "sv08-043",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "043",
+    "name": "Spheal",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/043"
+  },
+  {
+    "cardId": "en-sv08-044",
+    "sourceCardId": "sv08-044",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "044",
+    "name": "Sealeo",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/044"
+  },
+  {
+    "cardId": "en-sv08-045",
+    "sourceCardId": "sv08-045",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "045",
+    "name": "Walrein",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/045"
+  },
+  {
+    "cardId": "en-sv08-046",
+    "sourceCardId": "sv08-046",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "046",
+    "name": "Shellos",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/046"
+  },
+  {
+    "cardId": "en-sv08-047",
+    "sourceCardId": "sv08-047",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "047",
+    "name": "Cryogonal",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/047"
+  },
+  {
+    "cardId": "en-sv08-048",
+    "sourceCardId": "sv08-048",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "048",
+    "name": "Black Kyurem ex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/048"
+  },
+  {
+    "cardId": "en-sv08-049",
+    "sourceCardId": "sv08-049",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "049",
+    "name": "Bruxish",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/049"
+  },
+  {
+    "cardId": "en-sv08-050",
+    "sourceCardId": "sv08-050",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "050",
+    "name": "Quaxly",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/050"
+  },
+  {
+    "cardId": "en-sv08-051",
+    "sourceCardId": "sv08-051",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "051",
+    "name": "Quaxwell",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/051"
+  },
+  {
+    "cardId": "en-sv08-052",
+    "sourceCardId": "sv08-052",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "052",
+    "name": "Quaquaval",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/052"
+  },
+  {
+    "cardId": "en-sv08-053",
+    "sourceCardId": "sv08-053",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "053",
+    "name": "Cetoddle",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/053"
+  },
+  {
+    "cardId": "en-sv08-054",
+    "sourceCardId": "sv08-054",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "054",
+    "name": "Cetitan",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/054"
+  },
+  {
+    "cardId": "en-sv08-055",
+    "sourceCardId": "sv08-055",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "055",
+    "name": "Iron Bundle",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/055"
+  },
+  {
+    "cardId": "en-sv08-056",
+    "sourceCardId": "sv08-056",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "056",
+    "name": "Chien-Pao",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/056"
+  },
+  {
+    "cardId": "en-sv08-057",
+    "sourceCardId": "sv08-057",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "057",
+    "name": "Pikachu ex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/057"
+  },
+  {
+    "cardId": "en-sv08-058",
+    "sourceCardId": "sv08-058",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "058",
+    "name": "Magnemite",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/058"
+  },
+  {
+    "cardId": "en-sv08-059",
+    "sourceCardId": "sv08-059",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "059",
+    "name": "Magneton",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/059"
+  },
+  {
+    "cardId": "en-sv08-060",
+    "sourceCardId": "sv08-060",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "060",
+    "name": "Magnezone",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/060"
+  },
+  {
+    "cardId": "en-sv08-061",
+    "sourceCardId": "sv08-061",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "061",
+    "name": "Rotom",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/061"
+  },
+  {
+    "cardId": "en-sv08-062",
+    "sourceCardId": "sv08-062",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "062",
+    "name": "Blitzle",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/062"
+  },
+  {
+    "cardId": "en-sv08-063",
+    "sourceCardId": "sv08-063",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "063",
+    "name": "Zebstrika",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/063"
+  },
+  {
+    "cardId": "en-sv08-064",
+    "sourceCardId": "sv08-064",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "064",
+    "name": "Stunfisk",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/064"
+  },
+  {
+    "cardId": "en-sv08-065",
+    "sourceCardId": "sv08-065",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "065",
+    "name": "Tapu Koko",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/065"
+  },
+  {
+    "cardId": "en-sv08-066",
+    "sourceCardId": "sv08-066",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "066",
+    "name": "Wattrel",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/066"
+  },
+  {
+    "cardId": "en-sv08-067",
+    "sourceCardId": "sv08-067",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "067",
+    "name": "Kilowattrel",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/067"
+  },
+  {
+    "cardId": "en-sv08-068",
+    "sourceCardId": "sv08-068",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "068",
+    "name": "Kilowattrel ex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/068"
+  },
+  {
+    "cardId": "en-sv08-069",
+    "sourceCardId": "sv08-069",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "069",
+    "name": "Miraidon",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/069"
+  },
+  {
+    "cardId": "en-sv08-070",
+    "sourceCardId": "sv08-070",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "070",
+    "name": "Togepi",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/070"
+  },
+  {
+    "cardId": "en-sv08-071",
+    "sourceCardId": "sv08-071",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "071",
+    "name": "Togetic",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/071"
+  },
+  {
+    "cardId": "en-sv08-072",
+    "sourceCardId": "sv08-072",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "072",
+    "name": "Togekiss",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/072"
+  },
+  {
+    "cardId": "en-sv08-073",
+    "sourceCardId": "sv08-073",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "073",
+    "name": "Marill",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/073"
+  },
+  {
+    "cardId": "en-sv08-074",
+    "sourceCardId": "sv08-074",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "074",
+    "name": "Azumarill",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/074"
+  },
+  {
+    "cardId": "en-sv08-075",
+    "sourceCardId": "sv08-075",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "075",
+    "name": "Smoochum",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/075"
+  },
+  {
+    "cardId": "en-sv08-076",
+    "sourceCardId": "sv08-076",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "076",
+    "name": "Latias ex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/076"
+  },
+  {
+    "cardId": "en-sv08-077",
+    "sourceCardId": "sv08-077",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "077",
+    "name": "Latios",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/077"
+  },
+  {
+    "cardId": "en-sv08-078",
+    "sourceCardId": "sv08-078",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "078",
+    "name": "Uxie",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/078"
+  },
+  {
+    "cardId": "en-sv08-079",
+    "sourceCardId": "sv08-079",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "079",
+    "name": "Mesprit",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/079"
+  },
+  {
+    "cardId": "en-sv08-080",
+    "sourceCardId": "sv08-080",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "080",
+    "name": "Azelf",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/080"
+  },
+  {
+    "cardId": "en-sv08-081",
+    "sourceCardId": "sv08-081",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "081",
+    "name": "Sigilyph",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/081"
+  },
+  {
+    "cardId": "en-sv08-082",
+    "sourceCardId": "sv08-082",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "082",
+    "name": "Yamask",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/082"
+  },
+  {
+    "cardId": "en-sv08-083",
+    "sourceCardId": "sv08-083",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "083",
+    "name": "Cofagrigus",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/083"
+  },
+  {
+    "cardId": "en-sv08-084",
+    "sourceCardId": "sv08-084",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "084",
+    "name": "Espurr",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/084"
+  },
+  {
+    "cardId": "en-sv08-085",
+    "sourceCardId": "sv08-085",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "085",
+    "name": "Meowstic",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/085"
+  },
+  {
+    "cardId": "en-sv08-086",
+    "sourceCardId": "sv08-086",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "086",
+    "name": "Sylveon ex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/086"
+  },
+  {
+    "cardId": "en-sv08-087",
+    "sourceCardId": "sv08-087",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "087",
+    "name": "Dedenne",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/087"
+  },
+  {
+    "cardId": "en-sv08-088",
+    "sourceCardId": "sv08-088",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "088",
+    "name": "Xerneas",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/088"
+  },
+  {
+    "cardId": "en-sv08-089",
+    "sourceCardId": "sv08-089",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "089",
+    "name": "Oricorio",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/089"
+  },
+  {
+    "cardId": "en-sv08-090",
+    "sourceCardId": "sv08-090",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "090",
+    "name": "Sandygast",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/090"
+  },
+  {
+    "cardId": "en-sv08-091",
+    "sourceCardId": "sv08-091",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "091",
+    "name": "Palossand ex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/091"
+  },
+  {
+    "cardId": "en-sv08-092",
+    "sourceCardId": "sv08-092",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "092",
+    "name": "Tapu Lele",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/092"
+  },
+  {
+    "cardId": "en-sv08-093",
+    "sourceCardId": "sv08-093",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "093",
+    "name": "Indeedee",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/093"
+  },
+  {
+    "cardId": "en-sv08-094",
+    "sourceCardId": "sv08-094",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "094",
+    "name": "Flittle",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/094"
+  },
+  {
+    "cardId": "en-sv08-095",
+    "sourceCardId": "sv08-095",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "095",
+    "name": "Espathra",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/095"
+  },
+  {
+    "cardId": "en-sv08-096",
+    "sourceCardId": "sv08-096",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "096",
+    "name": "Flutter Mane",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/096"
+  },
+  {
+    "cardId": "en-sv08-097",
+    "sourceCardId": "sv08-097",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "097",
+    "name": "Gimmighoul",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/097"
+  },
+  {
+    "cardId": "en-sv08-098",
+    "sourceCardId": "sv08-098",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "098",
+    "name": "Mankey",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/098"
+  },
+  {
+    "cardId": "en-sv08-099",
+    "sourceCardId": "sv08-099",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "099",
+    "name": "Primeape",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/099"
+  },
+  {
+    "cardId": "en-sv08-100",
+    "sourceCardId": "sv08-100",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "100",
+    "name": "Annihilape",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/100"
+  },
+  {
+    "cardId": "en-sv08-101",
+    "sourceCardId": "sv08-101",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "101",
+    "name": "Paldean Tauros",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/101"
+  },
+  {
+    "cardId": "en-sv08-102",
+    "sourceCardId": "sv08-102",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "102",
+    "name": "Phanpy",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/102"
+  },
+  {
+    "cardId": "en-sv08-103",
+    "sourceCardId": "sv08-103",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "103",
+    "name": "Donphan",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/103"
+  },
+  {
+    "cardId": "en-sv08-104",
+    "sourceCardId": "sv08-104",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "104",
+    "name": "Trapinch",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/104"
+  },
+  {
+    "cardId": "en-sv08-105",
+    "sourceCardId": "sv08-105",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "105",
+    "name": "Vibrava",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/105"
+  },
+  {
+    "cardId": "en-sv08-106",
+    "sourceCardId": "sv08-106",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "106",
+    "name": "Flygon ex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/106"
+  },
+  {
+    "cardId": "en-sv08-107",
+    "sourceCardId": "sv08-107",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "107",
+    "name": "Gastrodon",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/107"
+  },
+  {
+    "cardId": "en-sv08-108",
+    "sourceCardId": "sv08-108",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "108",
+    "name": "Drilbur",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/108"
+  },
+  {
+    "cardId": "en-sv08-109",
+    "sourceCardId": "sv08-109",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "109",
+    "name": "Excadrill",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/109"
+  },
+  {
+    "cardId": "en-sv08-110",
+    "sourceCardId": "sv08-110",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "110",
+    "name": "Landorus",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/110"
+  },
+  {
+    "cardId": "en-sv08-111",
+    "sourceCardId": "sv08-111",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "111",
+    "name": "Passimian",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/111"
+  },
+  {
+    "cardId": "en-sv08-112",
+    "sourceCardId": "sv08-112",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "112",
+    "name": "Clobbopus",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/112"
+  },
+  {
+    "cardId": "en-sv08-113",
+    "sourceCardId": "sv08-113",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "113",
+    "name": "Grapploct",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/113"
+  },
+  {
+    "cardId": "en-sv08-114",
+    "sourceCardId": "sv08-114",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "114",
+    "name": "Glimmet",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/114"
+  },
+  {
+    "cardId": "en-sv08-115",
+    "sourceCardId": "sv08-115",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "115",
+    "name": "Glimmora",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/115"
+  },
+  {
+    "cardId": "en-sv08-116",
+    "sourceCardId": "sv08-116",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "116",
+    "name": "Koraidon",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/116"
+  },
+  {
+    "cardId": "en-sv08-117",
+    "sourceCardId": "sv08-117",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "117",
+    "name": "Deino",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/117"
+  },
+  {
+    "cardId": "en-sv08-118",
+    "sourceCardId": "sv08-118",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "118",
+    "name": "Zweilous",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/118"
+  },
+  {
+    "cardId": "en-sv08-119",
+    "sourceCardId": "sv08-119",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "119",
+    "name": "Hydreigon ex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/119"
+  },
+  {
+    "cardId": "en-sv08-120",
+    "sourceCardId": "sv08-120",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "120",
+    "name": "Shroodle",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/120"
+  },
+  {
+    "cardId": "en-sv08-121",
+    "sourceCardId": "sv08-121",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "121",
+    "name": "Grafaiai",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/121"
+  },
+  {
+    "cardId": "en-sv08-122",
+    "sourceCardId": "sv08-122",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "122",
+    "name": "Alolan Diglett",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/122"
+  },
+  {
+    "cardId": "en-sv08-123",
+    "sourceCardId": "sv08-123",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "123",
+    "name": "Alolan Dugtrio",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/123"
+  },
+  {
+    "cardId": "en-sv08-124",
+    "sourceCardId": "sv08-124",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "124",
+    "name": "Skarmory",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/124"
+  },
+  {
+    "cardId": "en-sv08-125",
+    "sourceCardId": "sv08-125",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "125",
+    "name": "Registeel",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/125"
+  },
+  {
+    "cardId": "en-sv08-126",
+    "sourceCardId": "sv08-126",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "126",
+    "name": "Bronzor",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/126"
+  },
+  {
+    "cardId": "en-sv08-127",
+    "sourceCardId": "sv08-127",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "127",
+    "name": "Bronzong",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/127"
+  },
+  {
+    "cardId": "en-sv08-128",
+    "sourceCardId": "sv08-128",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "128",
+    "name": "Klefki",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/128"
+  },
+  {
+    "cardId": "en-sv08-129",
+    "sourceCardId": "sv08-129",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "129",
+    "name": "Duraludon",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/129"
+  },
+  {
+    "cardId": "en-sv08-130",
+    "sourceCardId": "sv08-130",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "130",
+    "name": "Archaludon ex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/130"
+  },
+  {
+    "cardId": "en-sv08-131",
+    "sourceCardId": "sv08-131",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "131",
+    "name": "Gholdengo",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/131"
+  },
+  {
+    "cardId": "en-sv08-132",
+    "sourceCardId": "sv08-132",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "132",
+    "name": "Iron Crown",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/132"
+  },
+  {
+    "cardId": "en-sv08-133",
+    "sourceCardId": "sv08-133",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "133",
+    "name": "Alolan Exeggutor ex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/133"
+  },
+  {
+    "cardId": "en-sv08-134",
+    "sourceCardId": "sv08-134",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "134",
+    "name": "Altaria",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/134"
+  },
+  {
+    "cardId": "en-sv08-135",
+    "sourceCardId": "sv08-135",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "135",
+    "name": "Dialga",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/135"
+  },
+  {
+    "cardId": "en-sv08-136",
+    "sourceCardId": "sv08-136",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "136",
+    "name": "Palkia",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/136"
+  },
+  {
+    "cardId": "en-sv08-137",
+    "sourceCardId": "sv08-137",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "137",
+    "name": "Turtonator",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/137"
+  },
+  {
+    "cardId": "en-sv08-138",
+    "sourceCardId": "sv08-138",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "138",
+    "name": "Applin",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/138"
+  },
+  {
+    "cardId": "en-sv08-139",
+    "sourceCardId": "sv08-139",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "139",
+    "name": "Flapple",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/139"
+  },
+  {
+    "cardId": "en-sv08-140",
+    "sourceCardId": "sv08-140",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "140",
+    "name": "Appletun",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/140"
+  },
+  {
+    "cardId": "en-sv08-141",
+    "sourceCardId": "sv08-141",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "141",
+    "name": "Eternatus",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/141"
+  },
+  {
+    "cardId": "en-sv08-142",
+    "sourceCardId": "sv08-142",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "142",
+    "name": "Tatsugiri ex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/142"
+  },
+  {
+    "cardId": "en-sv08-143",
+    "sourceCardId": "sv08-143",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "143",
+    "name": "Eevee",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/143"
+  },
+  {
+    "cardId": "en-sv08-144",
+    "sourceCardId": "sv08-144",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "144",
+    "name": "Snorlax",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/144"
+  },
+  {
+    "cardId": "en-sv08-145",
+    "sourceCardId": "sv08-145",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "145",
+    "name": "Slakoth",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/145"
+  },
+  {
+    "cardId": "en-sv08-146",
+    "sourceCardId": "sv08-146",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "146",
+    "name": "Vigoroth",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/146"
+  },
+  {
+    "cardId": "en-sv08-147",
+    "sourceCardId": "sv08-147",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "147",
+    "name": "Slaking ex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/147"
+  },
+  {
+    "cardId": "en-sv08-148",
+    "sourceCardId": "sv08-148",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "148",
+    "name": "Swablu",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/148"
+  },
+  {
+    "cardId": "en-sv08-149",
+    "sourceCardId": "sv08-149",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "149",
+    "name": "Zangoose",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/149"
+  },
+  {
+    "cardId": "en-sv08-150",
+    "sourceCardId": "sv08-150",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "150",
+    "name": "Kecleon",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/150"
+  },
+  {
+    "cardId": "en-sv08-151",
+    "sourceCardId": "sv08-151",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "151",
+    "name": "Bouffalant",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/151"
+  },
+  {
+    "cardId": "en-sv08-152",
+    "sourceCardId": "sv08-152",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "152",
+    "name": "Rufflet",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/152"
+  },
+  {
+    "cardId": "en-sv08-153",
+    "sourceCardId": "sv08-153",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "153",
+    "name": "Braviary",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/153"
+  },
+  {
+    "cardId": "en-sv08-154",
+    "sourceCardId": "sv08-154",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "154",
+    "name": "Helioptile",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/154"
+  },
+  {
+    "cardId": "en-sv08-155",
+    "sourceCardId": "sv08-155",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "155",
+    "name": "Heliolisk",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/155"
+  },
+  {
+    "cardId": "en-sv08-156",
+    "sourceCardId": "sv08-156",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "156",
+    "name": "Oranguru",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/156"
+  },
+  {
+    "cardId": "en-sv08-157",
+    "sourceCardId": "sv08-157",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "157",
+    "name": "Tandemaus",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/157"
+  },
+  {
+    "cardId": "en-sv08-158",
+    "sourceCardId": "sv08-158",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "158",
+    "name": "Maushold",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/158"
+  },
+  {
+    "cardId": "en-sv08-159",
+    "sourceCardId": "sv08-159",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "159",
+    "name": "Cyclizar ex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/159"
+  },
+  {
+    "cardId": "en-sv08-160",
+    "sourceCardId": "sv08-160",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "160",
+    "name": "Flamigo ex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/160"
+  },
+  {
+    "cardId": "en-sv08-161",
+    "sourceCardId": "sv08-161",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "161",
+    "name": "Terapagos",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/161"
+  },
+  {
+    "cardId": "en-sv08-162",
+    "sourceCardId": "sv08-162",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "162",
+    "name": "Amulet of Hope",
+    "category": "Trainer",
+    "rawRarity": "ACE SPEC Rare",
+    "rarity": "ACE",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/162"
+  },
+  {
+    "cardId": "en-sv08-163",
+    "sourceCardId": "sv08-163",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "163",
+    "name": "Babiri Berry",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/163"
+  },
+  {
+    "cardId": "en-sv08-164",
+    "sourceCardId": "sv08-164",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "164",
+    "name": "Brilliant Blender",
+    "category": "Trainer",
+    "rawRarity": "ACE SPEC Rare",
+    "rarity": "ACE",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/164"
+  },
+  {
+    "cardId": "en-sv08-165",
+    "sourceCardId": "sv08-165",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "165",
+    "name": "Call Bell",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/165"
+  },
+  {
+    "cardId": "en-sv08-166",
+    "sourceCardId": "sv08-166",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "166",
+    "name": "Chill Teaser Toy",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/166"
+  },
+  {
+    "cardId": "en-sv08-167",
+    "sourceCardId": "sv08-167",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "167",
+    "name": "Clemont's Quick Wit",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/167"
+  },
+  {
+    "cardId": "en-sv08-168",
+    "sourceCardId": "sv08-168",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "168",
+    "name": "Colbur Berry",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/168"
+  },
+  {
+    "cardId": "en-sv08-169",
+    "sourceCardId": "sv08-169",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "169",
+    "name": "Counter Gain",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/169"
+  },
+  {
+    "cardId": "en-sv08-170",
+    "sourceCardId": "sv08-170",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "170",
+    "name": "Cyrano",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/170"
+  },
+  {
+    "cardId": "en-sv08-171",
+    "sourceCardId": "sv08-171",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "171",
+    "name": "Deduction Kit",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/171"
+  },
+  {
+    "cardId": "en-sv08-172",
+    "sourceCardId": "sv08-172",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "172",
+    "name": "Dragon Elixir",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/172"
+  },
+  {
+    "cardId": "en-sv08-173",
+    "sourceCardId": "sv08-173",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "173",
+    "name": "Drasna",
+    "category": "Trainer",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/173"
+  },
+  {
+    "cardId": "en-sv08-174",
+    "sourceCardId": "sv08-174",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "174",
+    "name": "Drayton",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/174"
+  },
+  {
+    "cardId": "en-sv08-175",
+    "sourceCardId": "sv08-175",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "175",
+    "name": "Dusk Ball",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/175"
+  },
+  {
+    "cardId": "en-sv08-176",
+    "sourceCardId": "sv08-176",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "176",
+    "name": "Energy Search Pro",
+    "category": "Trainer",
+    "rawRarity": "ACE SPEC Rare",
+    "rarity": "ACE",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/176"
+  },
+  {
+    "cardId": "en-sv08-177",
+    "sourceCardId": "sv08-177",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "177",
+    "name": "Gravity Mountain",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/177"
+  },
+  {
+    "cardId": "en-sv08-178",
+    "sourceCardId": "sv08-178",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "178",
+    "name": "Jasmine's Gaze",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/178"
+  },
+  {
+    "cardId": "en-sv08-179",
+    "sourceCardId": "sv08-179",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "179",
+    "name": "Lisia's Appeal",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/179"
+  },
+  {
+    "cardId": "en-sv08-180",
+    "sourceCardId": "sv08-180",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "180",
+    "name": "Lively Stadium",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/180"
+  },
+  {
+    "cardId": "en-sv08-181",
+    "sourceCardId": "sv08-181",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "181",
+    "name": "Meddling Memo",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/181"
+  },
+  {
+    "cardId": "en-sv08-182",
+    "sourceCardId": "sv08-182",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "182",
+    "name": "Megaton Blower",
+    "category": "Trainer",
+    "rawRarity": "ACE SPEC Rare",
+    "rarity": "ACE",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/182"
+  },
+  {
+    "cardId": "en-sv08-183",
+    "sourceCardId": "sv08-183",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "183",
+    "name": "Miracle Headset",
+    "category": "Trainer",
+    "rawRarity": "ACE SPEC Rare",
+    "rarity": "ACE",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/183"
+  },
+  {
+    "cardId": "en-sv08-184",
+    "sourceCardId": "sv08-184",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "184",
+    "name": "Passho Berry",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/184"
+  },
+  {
+    "cardId": "en-sv08-185",
+    "sourceCardId": "sv08-185",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "185",
+    "name": "Precious Trolley",
+    "category": "Trainer",
+    "rawRarity": "ACE SPEC Rare",
+    "rarity": "ACE",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/185"
+  },
+  {
+    "cardId": "en-sv08-186",
+    "sourceCardId": "sv08-186",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "186",
+    "name": "Scramble Switch",
+    "category": "Trainer",
+    "rawRarity": "ACE SPEC Rare",
+    "rarity": "ACE",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/186"
+  },
+  {
+    "cardId": "en-sv08-187",
+    "sourceCardId": "sv08-187",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "187",
+    "name": "Surfer",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/187"
+  },
+  {
+    "cardId": "en-sv08-188",
+    "sourceCardId": "sv08-188",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "188",
+    "name": "Technical Machine: Fluorite",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/188"
+  },
+  {
+    "cardId": "en-sv08-189",
+    "sourceCardId": "sv08-189",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "189",
+    "name": "Tera Orb",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/189"
+  },
+  {
+    "cardId": "en-sv08-190",
+    "sourceCardId": "sv08-190",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "190",
+    "name": "Tyme",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/190"
+  },
+  {
+    "cardId": "en-sv08-191",
+    "sourceCardId": "sv08-191",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "191",
+    "name": "Enriching Energy",
+    "category": "Energy",
+    "rawRarity": "ACE SPEC Rare",
+    "rarity": "ACE",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/191"
+  },
+  {
+    "cardId": "en-sv08-192",
+    "sourceCardId": "sv08-192",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "192",
+    "name": "Exeggcute",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/192"
+  },
+  {
+    "cardId": "en-sv08-193",
+    "sourceCardId": "sv08-193",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "193",
+    "name": "Vivillon",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/193"
+  },
+  {
+    "cardId": "en-sv08-194",
+    "sourceCardId": "sv08-194",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "194",
+    "name": "Shiinotic",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/194"
+  },
+  {
+    "cardId": "en-sv08-195",
+    "sourceCardId": "sv08-195",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "195",
+    "name": "Castform Sunny Form",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/195"
+  },
+  {
+    "cardId": "en-sv08-196",
+    "sourceCardId": "sv08-196",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "196",
+    "name": "Larvesta",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/196"
+  },
+  {
+    "cardId": "en-sv08-197",
+    "sourceCardId": "sv08-197",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "197",
+    "name": "Ceruledge",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/197"
+  },
+  {
+    "cardId": "en-sv08-198",
+    "sourceCardId": "sv08-198",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "198",
+    "name": "Feebas",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/198"
+  },
+  {
+    "cardId": "en-sv08-199",
+    "sourceCardId": "sv08-199",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "199",
+    "name": "Spheal",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/199"
+  },
+  {
+    "cardId": "en-sv08-200",
+    "sourceCardId": "sv08-200",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "200",
+    "name": "Bruxish",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/200"
+  },
+  {
+    "cardId": "en-sv08-201",
+    "sourceCardId": "sv08-201",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "201",
+    "name": "Cetitan",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/201"
+  },
+  {
+    "cardId": "en-sv08-202",
+    "sourceCardId": "sv08-202",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "202",
+    "name": "Stunfisk",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/202"
+  },
+  {
+    "cardId": "en-sv08-203",
+    "sourceCardId": "sv08-203",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "203",
+    "name": "Latios",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/203"
+  },
+  {
+    "cardId": "en-sv08-204",
+    "sourceCardId": "sv08-204",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "204",
+    "name": "Mesprit",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/204"
+  },
+  {
+    "cardId": "en-sv08-205",
+    "sourceCardId": "sv08-205",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "205",
+    "name": "Phanpy",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/205"
+  },
+  {
+    "cardId": "en-sv08-206",
+    "sourceCardId": "sv08-206",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "206",
+    "name": "Vibrava",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/206"
+  },
+  {
+    "cardId": "en-sv08-207",
+    "sourceCardId": "sv08-207",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "207",
+    "name": "Clobbopus",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/207"
+  },
+  {
+    "cardId": "en-sv08-208",
+    "sourceCardId": "sv08-208",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "208",
+    "name": "Alolan Dugtrio",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/208"
+  },
+  {
+    "cardId": "en-sv08-209",
+    "sourceCardId": "sv08-209",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "209",
+    "name": "Skarmory",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/209"
+  },
+  {
+    "cardId": "en-sv08-210",
+    "sourceCardId": "sv08-210",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "210",
+    "name": "Flapple",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/210"
+  },
+  {
+    "cardId": "en-sv08-211",
+    "sourceCardId": "sv08-211",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "211",
+    "name": "Appletun",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/211"
+  },
+  {
+    "cardId": "en-sv08-212",
+    "sourceCardId": "sv08-212",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "212",
+    "name": "Slakoth",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/212"
+  },
+  {
+    "cardId": "en-sv08-213",
+    "sourceCardId": "sv08-213",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "213",
+    "name": "Kecleon",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/213"
+  },
+  {
+    "cardId": "en-sv08-214",
+    "sourceCardId": "sv08-214",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "214",
+    "name": "Braviary",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/214"
+  },
+  {
+    "cardId": "en-sv08-215",
+    "sourceCardId": "sv08-215",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "215",
+    "name": "Durant ex",
+    "category": "Pokemon",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/215"
+  },
+  {
+    "cardId": "en-sv08-216",
+    "sourceCardId": "sv08-216",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "216",
+    "name": "Scovillain ex",
+    "category": "Pokemon",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/216"
+  },
+  {
+    "cardId": "en-sv08-217",
+    "sourceCardId": "sv08-217",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "217",
+    "name": "Milotic ex",
+    "category": "Pokemon",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/217"
+  },
+  {
+    "cardId": "en-sv08-218",
+    "sourceCardId": "sv08-218",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "218",
+    "name": "Black Kyurem ex",
+    "category": "Pokemon",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/218"
+  },
+  {
+    "cardId": "en-sv08-219",
+    "sourceCardId": "sv08-219",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "219",
+    "name": "Pikachu ex",
+    "category": "Pokemon",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/219"
+  },
+  {
+    "cardId": "en-sv08-220",
+    "sourceCardId": "sv08-220",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "220",
+    "name": "Latias ex",
+    "category": "Pokemon",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/220"
+  },
+  {
+    "cardId": "en-sv08-221",
+    "sourceCardId": "sv08-221",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "221",
+    "name": "Palossand ex",
+    "category": "Pokemon",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/221"
+  },
+  {
+    "cardId": "en-sv08-222",
+    "sourceCardId": "sv08-222",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "222",
+    "name": "Flygon ex",
+    "category": "Pokemon",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/222"
+  },
+  {
+    "cardId": "en-sv08-223",
+    "sourceCardId": "sv08-223",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "223",
+    "name": "Hydreigon ex",
+    "category": "Pokemon",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/223"
+  },
+  {
+    "cardId": "en-sv08-224",
+    "sourceCardId": "sv08-224",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "224",
+    "name": "Archaludon ex",
+    "category": "Pokemon",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/224"
+  },
+  {
+    "cardId": "en-sv08-225",
+    "sourceCardId": "sv08-225",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "225",
+    "name": "Alolan Exeggutor ex",
+    "category": "Pokemon",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/225"
+  },
+  {
+    "cardId": "en-sv08-226",
+    "sourceCardId": "sv08-226",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "226",
+    "name": "Tatsugiri ex",
+    "category": "Pokemon",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/226"
+  },
+  {
+    "cardId": "en-sv08-227",
+    "sourceCardId": "sv08-227",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "227",
+    "name": "Slaking ex",
+    "category": "Pokemon",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/227"
+  },
+  {
+    "cardId": "en-sv08-228",
+    "sourceCardId": "sv08-228",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "228",
+    "name": "Cyclizar ex",
+    "category": "Pokemon",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/228"
+  },
+  {
+    "cardId": "en-sv08-229",
+    "sourceCardId": "sv08-229",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "229",
+    "name": "Clemont's Quick Wit",
+    "category": "Trainer",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/229"
+  },
+  {
+    "cardId": "en-sv08-230",
+    "sourceCardId": "sv08-230",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "230",
+    "name": "Cyrano",
+    "category": "Trainer",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/230"
+  },
+  {
+    "cardId": "en-sv08-231",
+    "sourceCardId": "sv08-231",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "231",
+    "name": "Drasna",
+    "category": "Trainer",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/231"
+  },
+  {
+    "cardId": "en-sv08-232",
+    "sourceCardId": "sv08-232",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "232",
+    "name": "Drayton",
+    "category": "Trainer",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/232"
+  },
+  {
+    "cardId": "en-sv08-233",
+    "sourceCardId": "sv08-233",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "233",
+    "name": "Jasmine's Gaze",
+    "category": "Trainer",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/233"
+  },
+  {
+    "cardId": "en-sv08-234",
+    "sourceCardId": "sv08-234",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "234",
+    "name": "Lisia's Appeal",
+    "category": "Trainer",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/234"
+  },
+  {
+    "cardId": "en-sv08-235",
+    "sourceCardId": "sv08-235",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "235",
+    "name": "Surfer",
+    "category": "Trainer",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/235"
+  },
+  {
+    "cardId": "en-sv08-236",
+    "sourceCardId": "sv08-236",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "236",
+    "name": "Durant ex",
+    "category": "Pokemon",
+    "rawRarity": "Special illustration rare",
+    "rarity": "SAR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/236"
+  },
+  {
+    "cardId": "en-sv08-237",
+    "sourceCardId": "sv08-237",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "237",
+    "name": "Milotic ex",
+    "category": "Pokemon",
+    "rawRarity": "Special illustration rare",
+    "rarity": "SAR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/237"
+  },
+  {
+    "cardId": "en-sv08-238",
+    "sourceCardId": "sv08-238",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "238",
+    "name": "Pikachu ex",
+    "category": "Pokemon",
+    "rawRarity": "Special illustration rare",
+    "rarity": "SAR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/238"
+  },
+  {
+    "cardId": "en-sv08-239",
+    "sourceCardId": "sv08-239",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "239",
+    "name": "Latias ex",
+    "category": "Pokemon",
+    "rawRarity": "Special illustration rare",
+    "rarity": "SAR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/239"
+  },
+  {
+    "cardId": "en-sv08-240",
+    "sourceCardId": "sv08-240",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "240",
+    "name": "Hydreigon ex",
+    "category": "Pokemon",
+    "rawRarity": "Special illustration rare",
+    "rarity": "SAR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/240"
+  },
+  {
+    "cardId": "en-sv08-241",
+    "sourceCardId": "sv08-241",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "241",
+    "name": "Archaludon ex",
+    "category": "Pokemon",
+    "rawRarity": "Special illustration rare",
+    "rarity": "SAR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/241"
+  },
+  {
+    "cardId": "en-sv08-242",
+    "sourceCardId": "sv08-242",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "242",
+    "name": "Alolan Exeggutor ex",
+    "category": "Pokemon",
+    "rawRarity": "Special illustration rare",
+    "rarity": "SAR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/242"
+  },
+  {
+    "cardId": "en-sv08-243",
+    "sourceCardId": "sv08-243",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "243",
+    "name": "Clemont's Quick Wit",
+    "category": "Trainer",
+    "rawRarity": "Special illustration rare",
+    "rarity": "SAR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/243"
+  },
+  {
+    "cardId": "en-sv08-244",
+    "sourceCardId": "sv08-244",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "244",
+    "name": "Drayton",
+    "category": "Trainer",
+    "rawRarity": "Special illustration rare",
+    "rarity": "SAR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/244"
+  },
+  {
+    "cardId": "en-sv08-245",
+    "sourceCardId": "sv08-245",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "245",
+    "name": "Jasmine's Gaze",
+    "category": "Trainer",
+    "rawRarity": "Special illustration rare",
+    "rarity": "SAR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/245"
+  },
+  {
+    "cardId": "en-sv08-246",
+    "sourceCardId": "sv08-246",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "246",
+    "name": "Lisia's Appeal",
+    "category": "Trainer",
+    "rawRarity": "Special illustration rare",
+    "rarity": "SAR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/246"
+  },
+  {
+    "cardId": "en-sv08-247",
+    "sourceCardId": "sv08-247",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "247",
+    "name": "Pikachu ex",
+    "category": "Pokemon",
+    "rawRarity": "Hyper rare",
+    "rarity": "UR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/247"
+  },
+  {
+    "cardId": "en-sv08-248",
+    "sourceCardId": "sv08-248",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "248",
+    "name": "Alolan Exeggutor ex",
+    "category": "Pokemon",
+    "rawRarity": "Hyper rare",
+    "rarity": "UR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/248"
+  },
+  {
+    "cardId": "en-sv08-249",
+    "sourceCardId": "sv08-249",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "249",
+    "name": "Counter Gain",
+    "category": "Trainer",
+    "rawRarity": "Hyper rare",
+    "rarity": "UR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/249"
+  },
+  {
+    "cardId": "en-sv08-250",
+    "sourceCardId": "sv08-250",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "250",
+    "name": "Gravity Mountain",
+    "category": "Trainer",
+    "rawRarity": "Hyper rare",
+    "rarity": "UR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/250"
+  },
+  {
+    "cardId": "en-sv08-251",
+    "sourceCardId": "sv08-251",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "251",
+    "name": "Night Stretcher",
+    "category": "Trainer",
+    "rawRarity": "Hyper rare",
+    "rarity": "UR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/251"
+  },
+  {
+    "cardId": "en-sv08-252",
+    "sourceCardId": "sv08-252",
+    "setId": "en-sv08",
+    "language": "en",
+    "localId": "252",
+    "name": "Jet Energy",
+    "category": "Energy",
+    "rawRarity": "Hyper rare",
+    "rarity": "UR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/en/sv/sv08/252"
+  }
+]

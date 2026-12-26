@@ -1,0 +1,3458 @@
+[
+  {
+    "cardId": "ja-sv2a-001",
+    "sourceCardId": "SV2a-001",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "001",
+    "name": "フシギダネ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/001"
+  },
+  {
+    "cardId": "ja-sv2a-002",
+    "sourceCardId": "SV2a-002",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "002",
+    "name": "フシギソウ",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/002"
+  },
+  {
+    "cardId": "ja-sv2a-003",
+    "sourceCardId": "SV2a-003",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "003",
+    "name": "フシギバナex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/003"
+  },
+  {
+    "cardId": "ja-sv2a-004",
+    "sourceCardId": "SV2a-004",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "004",
+    "name": "ヒトカゲ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/004"
+  },
+  {
+    "cardId": "ja-sv2a-005",
+    "sourceCardId": "SV2a-005",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "005",
+    "name": "リザード",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/005"
+  },
+  {
+    "cardId": "ja-sv2a-006",
+    "sourceCardId": "SV2a-006",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "006",
+    "name": "リザードンex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/006"
+  },
+  {
+    "cardId": "ja-sv2a-007",
+    "sourceCardId": "SV2a-007",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "007",
+    "name": "ゼニガメ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/007"
+  },
+  {
+    "cardId": "ja-sv2a-008",
+    "sourceCardId": "SV2a-008",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "008",
+    "name": "カメール",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/008"
+  },
+  {
+    "cardId": "ja-sv2a-009",
+    "sourceCardId": "SV2a-009",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "009",
+    "name": "カメックスex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/009"
+  },
+  {
+    "cardId": "ja-sv2a-010",
+    "sourceCardId": "SV2a-010",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "010",
+    "name": "キャタピー",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/010"
+  },
+  {
+    "cardId": "ja-sv2a-011",
+    "sourceCardId": "SV2a-011",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "011",
+    "name": "トランセル",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/011"
+  },
+  {
+    "cardId": "ja-sv2a-012",
+    "sourceCardId": "SV2a-012",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "012",
+    "name": "バタフリー",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/012"
+  },
+  {
+    "cardId": "ja-sv2a-013",
+    "sourceCardId": "SV2a-013",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "013",
+    "name": "ビードル",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/013"
+  },
+  {
+    "cardId": "ja-sv2a-014",
+    "sourceCardId": "SV2a-014",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "014",
+    "name": "コクーン",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/014"
+  },
+  {
+    "cardId": "ja-sv2a-015",
+    "sourceCardId": "SV2a-015",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "015",
+    "name": "スピアー",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/015"
+  },
+  {
+    "cardId": "ja-sv2a-016",
+    "sourceCardId": "SV2a-016",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "016",
+    "name": "ポッポ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/016"
+  },
+  {
+    "cardId": "ja-sv2a-017",
+    "sourceCardId": "SV2a-017",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "017",
+    "name": "ピジョン",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/017"
+  },
+  {
+    "cardId": "ja-sv2a-018",
+    "sourceCardId": "SV2a-018",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "018",
+    "name": "ピジョット",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/018"
+  },
+  {
+    "cardId": "ja-sv2a-019",
+    "sourceCardId": "SV2a-019",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "019",
+    "name": "コラッタ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/019"
+  },
+  {
+    "cardId": "ja-sv2a-020",
+    "sourceCardId": "SV2a-020",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "020",
+    "name": "ラッタ",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/020"
+  },
+  {
+    "cardId": "ja-sv2a-021",
+    "sourceCardId": "SV2a-021",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "021",
+    "name": "オニスズメ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/021"
+  },
+  {
+    "cardId": "ja-sv2a-022",
+    "sourceCardId": "SV2a-022",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "022",
+    "name": "オニドリル",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/022"
+  },
+  {
+    "cardId": "ja-sv2a-023",
+    "sourceCardId": "SV2a-023",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "023",
+    "name": "アーボ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/023"
+  },
+  {
+    "cardId": "ja-sv2a-024",
+    "sourceCardId": "SV2a-024",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "024",
+    "name": "アーボックex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/024"
+  },
+  {
+    "cardId": "ja-sv2a-025",
+    "sourceCardId": "SV2a-025",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "025",
+    "name": "ピカチュウ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/025"
+  },
+  {
+    "cardId": "ja-sv2a-026",
+    "sourceCardId": "SV2a-026",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "026",
+    "name": "ライチュウ",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/026"
+  },
+  {
+    "cardId": "ja-sv2a-027",
+    "sourceCardId": "SV2a-027",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "027",
+    "name": "サンド",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/027"
+  },
+  {
+    "cardId": "ja-sv2a-028",
+    "sourceCardId": "SV2a-028",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "028",
+    "name": "サンドパン",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/028"
+  },
+  {
+    "cardId": "ja-sv2a-029",
+    "sourceCardId": "SV2a-029",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "029",
+    "name": "ニドラン♀",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/029"
+  },
+  {
+    "cardId": "ja-sv2a-030",
+    "sourceCardId": "SV2a-030",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "030",
+    "name": "ニドリーナ",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/030"
+  },
+  {
+    "cardId": "ja-sv2a-031",
+    "sourceCardId": "SV2a-031",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "031",
+    "name": "ニドクイン",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/031"
+  },
+  {
+    "cardId": "ja-sv2a-032",
+    "sourceCardId": "SV2a-032",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "032",
+    "name": "ニドラン♂",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/032"
+  },
+  {
+    "cardId": "ja-sv2a-033",
+    "sourceCardId": "SV2a-033",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "033",
+    "name": "ニドリーノ",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/033"
+  },
+  {
+    "cardId": "ja-sv2a-034",
+    "sourceCardId": "SV2a-034",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "034",
+    "name": "ニドキング",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/034"
+  },
+  {
+    "cardId": "ja-sv2a-035",
+    "sourceCardId": "SV2a-035",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "035",
+    "name": "ピッピ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/035"
+  },
+  {
+    "cardId": "ja-sv2a-036",
+    "sourceCardId": "SV2a-036",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "036",
+    "name": "ピクシー",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/036"
+  },
+  {
+    "cardId": "ja-sv2a-037",
+    "sourceCardId": "SV2a-037",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "037",
+    "name": "ロコン",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/037"
+  },
+  {
+    "cardId": "ja-sv2a-038",
+    "sourceCardId": "SV2a-038",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "038",
+    "name": "キュウコンex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/038"
+  },
+  {
+    "cardId": "ja-sv2a-039",
+    "sourceCardId": "SV2a-039",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "039",
+    "name": "プリン",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/039"
+  },
+  {
+    "cardId": "ja-sv2a-040",
+    "sourceCardId": "SV2a-040",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "040",
+    "name": "プクリンex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/040"
+  },
+  {
+    "cardId": "ja-sv2a-041",
+    "sourceCardId": "SV2a-041",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "041",
+    "name": "ズバット",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/041"
+  },
+  {
+    "cardId": "ja-sv2a-042",
+    "sourceCardId": "SV2a-042",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "042",
+    "name": "ゴルバット",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/042"
+  },
+  {
+    "cardId": "ja-sv2a-043",
+    "sourceCardId": "SV2a-043",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "043",
+    "name": "ナゾノクサ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/043"
+  },
+  {
+    "cardId": "ja-sv2a-044",
+    "sourceCardId": "SV2a-044",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "044",
+    "name": "クサイハナ",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/044"
+  },
+  {
+    "cardId": "ja-sv2a-045",
+    "sourceCardId": "SV2a-045",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "045",
+    "name": "ラフレシア",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/045"
+  },
+  {
+    "cardId": "ja-sv2a-046",
+    "sourceCardId": "SV2a-046",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "046",
+    "name": "パラス",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/046"
+  },
+  {
+    "cardId": "ja-sv2a-047",
+    "sourceCardId": "SV2a-047",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "047",
+    "name": "パラセクト",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/047"
+  },
+  {
+    "cardId": "ja-sv2a-048",
+    "sourceCardId": "SV2a-048",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "048",
+    "name": "コンパン",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/048"
+  },
+  {
+    "cardId": "ja-sv2a-049",
+    "sourceCardId": "SV2a-049",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "049",
+    "name": "モルフォン",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/049"
+  },
+  {
+    "cardId": "ja-sv2a-050",
+    "sourceCardId": "SV2a-050",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "050",
+    "name": "ディグダ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/050"
+  },
+  {
+    "cardId": "ja-sv2a-051",
+    "sourceCardId": "SV2a-051",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "051",
+    "name": "ダグトリオ",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/051"
+  },
+  {
+    "cardId": "ja-sv2a-052",
+    "sourceCardId": "SV2a-052",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "052",
+    "name": "ニャース",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/052"
+  },
+  {
+    "cardId": "ja-sv2a-053",
+    "sourceCardId": "SV2a-053",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "053",
+    "name": "ペルシアン",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/053"
+  },
+  {
+    "cardId": "ja-sv2a-054",
+    "sourceCardId": "SV2a-054",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "054",
+    "name": "コダック",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/054"
+  },
+  {
+    "cardId": "ja-sv2a-055",
+    "sourceCardId": "SV2a-055",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "055",
+    "name": "ゴルダック",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/055"
+  },
+  {
+    "cardId": "ja-sv2a-056",
+    "sourceCardId": "SV2a-056",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "056",
+    "name": "マンキー",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/056"
+  },
+  {
+    "cardId": "ja-sv2a-057",
+    "sourceCardId": "SV2a-057",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "057",
+    "name": "オコリザル",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/057"
+  },
+  {
+    "cardId": "ja-sv2a-058",
+    "sourceCardId": "SV2a-058",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "058",
+    "name": "ガーディ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/058"
+  },
+  {
+    "cardId": "ja-sv2a-059",
+    "sourceCardId": "SV2a-059",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "059",
+    "name": "ウインディ",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/059"
+  },
+  {
+    "cardId": "ja-sv2a-060",
+    "sourceCardId": "SV2a-060",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "060",
+    "name": "ニョロモ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/060"
+  },
+  {
+    "cardId": "ja-sv2a-061",
+    "sourceCardId": "SV2a-061",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "061",
+    "name": "ニョロゾ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/061"
+  },
+  {
+    "cardId": "ja-sv2a-062",
+    "sourceCardId": "SV2a-062",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "062",
+    "name": "ニョロボン",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/062"
+  },
+  {
+    "cardId": "ja-sv2a-063",
+    "sourceCardId": "SV2a-063",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "063",
+    "name": "ケーシィ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/063"
+  },
+  {
+    "cardId": "ja-sv2a-064",
+    "sourceCardId": "SV2a-064",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "064",
+    "name": "ユンゲラー",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/064"
+  },
+  {
+    "cardId": "ja-sv2a-065",
+    "sourceCardId": "SV2a-065",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "065",
+    "name": "フーディンex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/065"
+  },
+  {
+    "cardId": "ja-sv2a-066",
+    "sourceCardId": "SV2a-066",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "066",
+    "name": "ワンリキー",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/066"
+  },
+  {
+    "cardId": "ja-sv2a-067",
+    "sourceCardId": "SV2a-067",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "067",
+    "name": "ゴーリキー",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/067"
+  },
+  {
+    "cardId": "ja-sv2a-068",
+    "sourceCardId": "SV2a-068",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "068",
+    "name": "カイリキー",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/068"
+  },
+  {
+    "cardId": "ja-sv2a-069",
+    "sourceCardId": "SV2a-069",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "069",
+    "name": "マダツボミ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/069"
+  },
+  {
+    "cardId": "ja-sv2a-070",
+    "sourceCardId": "SV2a-070",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "070",
+    "name": "ウツドン",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/070"
+  },
+  {
+    "cardId": "ja-sv2a-071",
+    "sourceCardId": "SV2a-071",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "071",
+    "name": "ウツボット",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/071"
+  },
+  {
+    "cardId": "ja-sv2a-072",
+    "sourceCardId": "SV2a-072",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "072",
+    "name": "メノクラゲ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/072"
+  },
+  {
+    "cardId": "ja-sv2a-073",
+    "sourceCardId": "SV2a-073",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "073",
+    "name": "ドククラゲ",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/073"
+  },
+  {
+    "cardId": "ja-sv2a-074",
+    "sourceCardId": "SV2a-074",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "074",
+    "name": "イシツブテ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/074"
+  },
+  {
+    "cardId": "ja-sv2a-075",
+    "sourceCardId": "SV2a-075",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "075",
+    "name": "ゴローン",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/075"
+  },
+  {
+    "cardId": "ja-sv2a-076",
+    "sourceCardId": "SV2a-076",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "076",
+    "name": "ゴローニャex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/076"
+  },
+  {
+    "cardId": "ja-sv2a-077",
+    "sourceCardId": "SV2a-077",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "077",
+    "name": "ポニータ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/077"
+  },
+  {
+    "cardId": "ja-sv2a-078",
+    "sourceCardId": "SV2a-078",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "078",
+    "name": "ギャロップ",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/078"
+  },
+  {
+    "cardId": "ja-sv2a-079",
+    "sourceCardId": "SV2a-079",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "079",
+    "name": "ヤドン",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/079"
+  },
+  {
+    "cardId": "ja-sv2a-080",
+    "sourceCardId": "SV2a-080",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "080",
+    "name": "ヤドラン",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/080"
+  },
+  {
+    "cardId": "ja-sv2a-081",
+    "sourceCardId": "SV2a-081",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "081",
+    "name": "コイル",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/081"
+  },
+  {
+    "cardId": "ja-sv2a-082",
+    "sourceCardId": "SV2a-082",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "082",
+    "name": "レアコイル",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/082"
+  },
+  {
+    "cardId": "ja-sv2a-083",
+    "sourceCardId": "SV2a-083",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "083",
+    "name": "カモネギ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/083"
+  },
+  {
+    "cardId": "ja-sv2a-084",
+    "sourceCardId": "SV2a-084",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "084",
+    "name": "ドードー",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/084"
+  },
+  {
+    "cardId": "ja-sv2a-085",
+    "sourceCardId": "SV2a-085",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "085",
+    "name": "ドードリオ",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/085"
+  },
+  {
+    "cardId": "ja-sv2a-086",
+    "sourceCardId": "SV2a-086",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "086",
+    "name": "パウワウ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/086"
+  },
+  {
+    "cardId": "ja-sv2a-087",
+    "sourceCardId": "SV2a-087",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "087",
+    "name": "ジュゴン",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/087"
+  },
+  {
+    "cardId": "ja-sv2a-088",
+    "sourceCardId": "SV2a-088",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "088",
+    "name": "ベトベター",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/088"
+  },
+  {
+    "cardId": "ja-sv2a-089",
+    "sourceCardId": "SV2a-089",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "089",
+    "name": "ベトベトン",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/089"
+  },
+  {
+    "cardId": "ja-sv2a-090",
+    "sourceCardId": "SV2a-090",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "090",
+    "name": "シェルダー",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/090"
+  },
+  {
+    "cardId": "ja-sv2a-091",
+    "sourceCardId": "SV2a-091",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "091",
+    "name": "パルシェン",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/091"
+  },
+  {
+    "cardId": "ja-sv2a-092",
+    "sourceCardId": "SV2a-092",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "092",
+    "name": "ゴース",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/092"
+  },
+  {
+    "cardId": "ja-sv2a-093",
+    "sourceCardId": "SV2a-093",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "093",
+    "name": "ゴースト",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/093"
+  },
+  {
+    "cardId": "ja-sv2a-094",
+    "sourceCardId": "SV2a-094",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "094",
+    "name": "ゲンガー",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/094"
+  },
+  {
+    "cardId": "ja-sv2a-095",
+    "sourceCardId": "SV2a-095",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "095",
+    "name": "イワーク",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/095"
+  },
+  {
+    "cardId": "ja-sv2a-096",
+    "sourceCardId": "SV2a-096",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "096",
+    "name": "スリープ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/096"
+  },
+  {
+    "cardId": "ja-sv2a-097",
+    "sourceCardId": "SV2a-097",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "097",
+    "name": "スリーパー",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/097"
+  },
+  {
+    "cardId": "ja-sv2a-098",
+    "sourceCardId": "SV2a-098",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "098",
+    "name": "クラブ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/098"
+  },
+  {
+    "cardId": "ja-sv2a-099",
+    "sourceCardId": "SV2a-099",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "099",
+    "name": "キングラー",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/099"
+  },
+  {
+    "cardId": "ja-sv2a-100",
+    "sourceCardId": "SV2a-100",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "100",
+    "name": "ビリリダマ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/100"
+  },
+  {
+    "cardId": "ja-sv2a-101",
+    "sourceCardId": "SV2a-101",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "101",
+    "name": "マルマイン",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/101"
+  },
+  {
+    "cardId": "ja-sv2a-102",
+    "sourceCardId": "SV2a-102",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "102",
+    "name": "タマタマ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/102"
+  },
+  {
+    "cardId": "ja-sv2a-103",
+    "sourceCardId": "SV2a-103",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "103",
+    "name": "ナッシー",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/103"
+  },
+  {
+    "cardId": "ja-sv2a-104",
+    "sourceCardId": "SV2a-104",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "104",
+    "name": "カラカラ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/104"
+  },
+  {
+    "cardId": "ja-sv2a-105",
+    "sourceCardId": "SV2a-105",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "105",
+    "name": "ガラガラ",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/105"
+  },
+  {
+    "cardId": "ja-sv2a-106",
+    "sourceCardId": "SV2a-106",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "106",
+    "name": "サワムラー",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/106"
+  },
+  {
+    "cardId": "ja-sv2a-107",
+    "sourceCardId": "SV2a-107",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "107",
+    "name": "エビワラー",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/107"
+  },
+  {
+    "cardId": "ja-sv2a-108",
+    "sourceCardId": "SV2a-108",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "108",
+    "name": "ベロリンガ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/108"
+  },
+  {
+    "cardId": "ja-sv2a-109",
+    "sourceCardId": "SV2a-109",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "109",
+    "name": "ドガース",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/109"
+  },
+  {
+    "cardId": "ja-sv2a-110",
+    "sourceCardId": "SV2a-110",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "110",
+    "name": "マタドガス",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/110"
+  },
+  {
+    "cardId": "ja-sv2a-111",
+    "sourceCardId": "SV2a-111",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "111",
+    "name": "サイホーン",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/111"
+  },
+  {
+    "cardId": "ja-sv2a-112",
+    "sourceCardId": "SV2a-112",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "112",
+    "name": "サイドン",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/112"
+  },
+  {
+    "cardId": "ja-sv2a-113",
+    "sourceCardId": "SV2a-113",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "113",
+    "name": "ラッキー",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/113"
+  },
+  {
+    "cardId": "ja-sv2a-114",
+    "sourceCardId": "SV2a-114",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "114",
+    "name": "モンジャラ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/114"
+  },
+  {
+    "cardId": "ja-sv2a-115",
+    "sourceCardId": "SV2a-115",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "115",
+    "name": "ガルーラex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/115"
+  },
+  {
+    "cardId": "ja-sv2a-116",
+    "sourceCardId": "SV2a-116",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "116",
+    "name": "タッツー",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/116"
+  },
+  {
+    "cardId": "ja-sv2a-117",
+    "sourceCardId": "SV2a-117",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "117",
+    "name": "シードラ",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/117"
+  },
+  {
+    "cardId": "ja-sv2a-118",
+    "sourceCardId": "SV2a-118",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "118",
+    "name": "トサキント",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/118"
+  },
+  {
+    "cardId": "ja-sv2a-119",
+    "sourceCardId": "SV2a-119",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "119",
+    "name": "アズマオウ",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/119"
+  },
+  {
+    "cardId": "ja-sv2a-120",
+    "sourceCardId": "SV2a-120",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "120",
+    "name": "ヒトデマン",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/120"
+  },
+  {
+    "cardId": "ja-sv2a-121",
+    "sourceCardId": "SV2a-121",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "121",
+    "name": "スターミー",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/121"
+  },
+  {
+    "cardId": "ja-sv2a-122",
+    "sourceCardId": "SV2a-122",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "122",
+    "name": "バリヤード",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/122"
+  },
+  {
+    "cardId": "ja-sv2a-123",
+    "sourceCardId": "SV2a-123",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "123",
+    "name": "ストライク",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/123"
+  },
+  {
+    "cardId": "ja-sv2a-124",
+    "sourceCardId": "SV2a-124",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "124",
+    "name": "ルージュラex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/124"
+  },
+  {
+    "cardId": "ja-sv2a-125",
+    "sourceCardId": "SV2a-125",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "125",
+    "name": "エレブー",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/125"
+  },
+  {
+    "cardId": "ja-sv2a-126",
+    "sourceCardId": "SV2a-126",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "126",
+    "name": "ブーバー",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/126"
+  },
+  {
+    "cardId": "ja-sv2a-127",
+    "sourceCardId": "SV2a-127",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "127",
+    "name": "カイロス",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/127"
+  },
+  {
+    "cardId": "ja-sv2a-128",
+    "sourceCardId": "SV2a-128",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "128",
+    "name": "ケンタロス",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/128"
+  },
+  {
+    "cardId": "ja-sv2a-129",
+    "sourceCardId": "SV2a-129",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "129",
+    "name": "コイキング",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/129"
+  },
+  {
+    "cardId": "ja-sv2a-130",
+    "sourceCardId": "SV2a-130",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "130",
+    "name": "ギャラドス",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/130"
+  },
+  {
+    "cardId": "ja-sv2a-131",
+    "sourceCardId": "SV2a-131",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "131",
+    "name": "ラプラス",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/131"
+  },
+  {
+    "cardId": "ja-sv2a-132",
+    "sourceCardId": "SV2a-132",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "132",
+    "name": "メタモン",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/132"
+  },
+  {
+    "cardId": "ja-sv2a-133",
+    "sourceCardId": "SV2a-133",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "133",
+    "name": "イーブイ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/133"
+  },
+  {
+    "cardId": "ja-sv2a-134",
+    "sourceCardId": "SV2a-134",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "134",
+    "name": "シャワーズ",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/134"
+  },
+  {
+    "cardId": "ja-sv2a-135",
+    "sourceCardId": "SV2a-135",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "135",
+    "name": "サンダース",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/135"
+  },
+  {
+    "cardId": "ja-sv2a-136",
+    "sourceCardId": "SV2a-136",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "136",
+    "name": "ブースター",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/136"
+  },
+  {
+    "cardId": "ja-sv2a-137",
+    "sourceCardId": "SV2a-137",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "137",
+    "name": "ポリゴン",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/137"
+  },
+  {
+    "cardId": "ja-sv2a-138",
+    "sourceCardId": "SV2a-138",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "138",
+    "name": "オムナイト",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/138"
+  },
+  {
+    "cardId": "ja-sv2a-139",
+    "sourceCardId": "SV2a-139",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "139",
+    "name": "オムスター",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/139"
+  },
+  {
+    "cardId": "ja-sv2a-140",
+    "sourceCardId": "SV2a-140",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "140",
+    "name": "カブト",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/140"
+  },
+  {
+    "cardId": "ja-sv2a-141",
+    "sourceCardId": "SV2a-141",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "141",
+    "name": "カブトプス",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/141"
+  },
+  {
+    "cardId": "ja-sv2a-142",
+    "sourceCardId": "SV2a-142",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "142",
+    "name": "プテラ",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/142"
+  },
+  {
+    "cardId": "ja-sv2a-143",
+    "sourceCardId": "SV2a-143",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "143",
+    "name": "カビゴン",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/143"
+  },
+  {
+    "cardId": "ja-sv2a-144",
+    "sourceCardId": "SV2a-144",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "144",
+    "name": "フリーザー",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/144"
+  },
+  {
+    "cardId": "ja-sv2a-145",
+    "sourceCardId": "SV2a-145",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "145",
+    "name": "サンダーex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/145"
+  },
+  {
+    "cardId": "ja-sv2a-146",
+    "sourceCardId": "SV2a-146",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "146",
+    "name": "ファイヤー",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/146"
+  },
+  {
+    "cardId": "ja-sv2a-147",
+    "sourceCardId": "SV2a-147",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "147",
+    "name": "ミニリュウ",
+    "category": "Pokemon",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/147"
+  },
+  {
+    "cardId": "ja-sv2a-148",
+    "sourceCardId": "SV2a-148",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "148",
+    "name": "ハクリュー",
+    "category": "Pokemon",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/148"
+  },
+  {
+    "cardId": "ja-sv2a-149",
+    "sourceCardId": "SV2a-149",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "149",
+    "name": "カイリュー",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/149"
+  },
+  {
+    "cardId": "ja-sv2a-150",
+    "sourceCardId": "SV2a-150",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "150",
+    "name": "ミュウツー",
+    "category": "Pokemon",
+    "rawRarity": "Rare",
+    "rarity": "R",
+    "availableVariants": [
+      "holo",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/150"
+  },
+  {
+    "cardId": "ja-sv2a-151",
+    "sourceCardId": "SV2a-151",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "151",
+    "name": "ミュウex",
+    "category": "Pokemon",
+    "rawRarity": "Double rare",
+    "rarity": "RR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/151"
+  },
+  {
+    "cardId": "ja-sv2a-152",
+    "sourceCardId": "SV2a-152",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "152",
+    "name": "エネルギーシール",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/152"
+  },
+  {
+    "cardId": "ja-sv2a-153",
+    "sourceCardId": "SV2a-153",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "153",
+    "name": "スナッチアーム",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/153"
+  },
+  {
+    "cardId": "ja-sv2a-154",
+    "sourceCardId": "SV2a-154",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "154",
+    "name": "古びたかいの化石",
+    "category": "Trainer",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/154"
+  },
+  {
+    "cardId": "ja-sv2a-155",
+    "sourceCardId": "SV2a-155",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "155",
+    "name": "古びたこうらの化石",
+    "category": "Trainer",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/155"
+  },
+  {
+    "cardId": "ja-sv2a-156",
+    "sourceCardId": "SV2a-156",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "156",
+    "name": "古びたひみつのコハク",
+    "category": "Trainer",
+    "rawRarity": "Common",
+    "rarity": "C",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/156"
+  },
+  {
+    "cardId": "ja-sv2a-157",
+    "sourceCardId": "SV2a-157",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "157",
+    "name": "安全ゴーグル",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/157"
+  },
+  {
+    "cardId": "ja-sv2a-158",
+    "sourceCardId": "SV2a-158",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "158",
+    "name": "大きなふうせん",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/158"
+  },
+  {
+    "cardId": "ja-sv2a-159",
+    "sourceCardId": "SV2a-159",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "159",
+    "name": "ガチガチバンド",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/159"
+  },
+  {
+    "cardId": "ja-sv2a-160",
+    "sourceCardId": "SV2a-160",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "160",
+    "name": "たべのこし",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/160"
+  },
+  {
+    "cardId": "ja-sv2a-161",
+    "sourceCardId": "SV2a-161",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "161",
+    "name": "エリカの招待",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/161"
+  },
+  {
+    "cardId": "ja-sv2a-162",
+    "sourceCardId": "SV2a-162",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "162",
+    "name": "サカキのカリスマ",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/162"
+  },
+  {
+    "cardId": "ja-sv2a-163",
+    "sourceCardId": "SV2a-163",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "163",
+    "name": "ナナミの手助け",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/163"
+  },
+  {
+    "cardId": "ja-sv2a-164",
+    "sourceCardId": "SV2a-164",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "164",
+    "name": "マサキの転送",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/164"
+  },
+  {
+    "cardId": "ja-sv2a-165",
+    "sourceCardId": "SV2a-165",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "165",
+    "name": "サイクリングロード",
+    "category": "Trainer",
+    "rawRarity": "Uncommon",
+    "rarity": "U",
+    "availableVariants": [
+      "normal",
+      "reverse_pokeball",
+      "reverse_masterball"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/165"
+  },
+  {
+    "cardId": "ja-sv2a-166",
+    "sourceCardId": "SV2a-166",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "166",
+    "name": "フシギダネ",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/166"
+  },
+  {
+    "cardId": "ja-sv2a-167",
+    "sourceCardId": "SV2a-167",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "167",
+    "name": "フシギソウ",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/167"
+  },
+  {
+    "cardId": "ja-sv2a-168",
+    "sourceCardId": "SV2a-168",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "168",
+    "name": "ヒトカゲ",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/168"
+  },
+  {
+    "cardId": "ja-sv2a-169",
+    "sourceCardId": "SV2a-169",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "169",
+    "name": "リザード",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/169"
+  },
+  {
+    "cardId": "ja-sv2a-170",
+    "sourceCardId": "SV2a-170",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "170",
+    "name": "ゼニガメ",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/170"
+  },
+  {
+    "cardId": "ja-sv2a-171",
+    "sourceCardId": "SV2a-171",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "171",
+    "name": "カメール",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/171"
+  },
+  {
+    "cardId": "ja-sv2a-172",
+    "sourceCardId": "SV2a-172",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "172",
+    "name": "キャタピー",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/172"
+  },
+  {
+    "cardId": "ja-sv2a-173",
+    "sourceCardId": "SV2a-173",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "173",
+    "name": "ピカチュウ",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/173"
+  },
+  {
+    "cardId": "ja-sv2a-174",
+    "sourceCardId": "SV2a-174",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "174",
+    "name": "ニドキング",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/174"
+  },
+  {
+    "cardId": "ja-sv2a-175",
+    "sourceCardId": "SV2a-175",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "175",
+    "name": "コダック",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/175"
+  },
+  {
+    "cardId": "ja-sv2a-176",
+    "sourceCardId": "SV2a-176",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "176",
+    "name": "ニョロゾ",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/176"
+  },
+  {
+    "cardId": "ja-sv2a-177",
+    "sourceCardId": "SV2a-177",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "177",
+    "name": "ゴーリキー",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/177"
+  },
+  {
+    "cardId": "ja-sv2a-178",
+    "sourceCardId": "SV2a-178",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "178",
+    "name": "モンジャラ",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/178"
+  },
+  {
+    "cardId": "ja-sv2a-179",
+    "sourceCardId": "SV2a-179",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "179",
+    "name": "バリヤード",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/179"
+  },
+  {
+    "cardId": "ja-sv2a-180",
+    "sourceCardId": "SV2a-180",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "180",
+    "name": "オムナイト",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/180"
+  },
+  {
+    "cardId": "ja-sv2a-181",
+    "sourceCardId": "SV2a-181",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "181",
+    "name": "カビゴン",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/181"
+  },
+  {
+    "cardId": "ja-sv2a-182",
+    "sourceCardId": "SV2a-182",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "182",
+    "name": "ハクリュー",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/182"
+  },
+  {
+    "cardId": "ja-sv2a-183",
+    "sourceCardId": "SV2a-183",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "183",
+    "name": "ミュウツー",
+    "category": "Pokemon",
+    "rawRarity": "Illustration rare",
+    "rarity": "AR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/183"
+  },
+  {
+    "cardId": "ja-sv2a-184",
+    "sourceCardId": "SV2a-184",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "184",
+    "name": "フシギバナex",
+    "category": "Pokemon",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/184"
+  },
+  {
+    "cardId": "ja-sv2a-185",
+    "sourceCardId": "SV2a-185",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "185",
+    "name": "リザードンex",
+    "category": "Pokemon",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/185"
+  },
+  {
+    "cardId": "ja-sv2a-186",
+    "sourceCardId": "SV2a-186",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "186",
+    "name": "カメックスex",
+    "category": "Pokemon",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/186"
+  },
+  {
+    "cardId": "ja-sv2a-187",
+    "sourceCardId": "SV2a-187",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "187",
+    "name": "アーボックex",
+    "category": "Pokemon",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/187"
+  },
+  {
+    "cardId": "ja-sv2a-188",
+    "sourceCardId": "SV2a-188",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "188",
+    "name": "キュウコンex",
+    "category": "Pokemon",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/188"
+  },
+  {
+    "cardId": "ja-sv2a-189",
+    "sourceCardId": "SV2a-189",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "189",
+    "name": "プクリンex",
+    "category": "Pokemon",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/189"
+  },
+  {
+    "cardId": "ja-sv2a-190",
+    "sourceCardId": "SV2a-190",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "190",
+    "name": "フーディンex",
+    "category": "Pokemon",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/190"
+  },
+  {
+    "cardId": "ja-sv2a-191",
+    "sourceCardId": "SV2a-191",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "191",
+    "name": "ゴローニャex",
+    "category": "Pokemon",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/191"
+  },
+  {
+    "cardId": "ja-sv2a-192",
+    "sourceCardId": "SV2a-192",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "192",
+    "name": "ガルーラex",
+    "category": "Pokemon",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/192"
+  },
+  {
+    "cardId": "ja-sv2a-193",
+    "sourceCardId": "SV2a-193",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "193",
+    "name": "ルージュラex",
+    "category": "Pokemon",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/193"
+  },
+  {
+    "cardId": "ja-sv2a-194",
+    "sourceCardId": "SV2a-194",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "194",
+    "name": "サンダーex",
+    "category": "Pokemon",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/194"
+  },
+  {
+    "cardId": "ja-sv2a-195",
+    "sourceCardId": "SV2a-195",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "195",
+    "name": "ミュウex",
+    "category": "Pokemon",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/195"
+  },
+  {
+    "cardId": "ja-sv2a-196",
+    "sourceCardId": "SV2a-196",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "196",
+    "name": "エリカの招待",
+    "category": "Trainer",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/196"
+  },
+  {
+    "cardId": "ja-sv2a-197",
+    "sourceCardId": "SV2a-197",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "197",
+    "name": "サカキのカリスマ",
+    "category": "Trainer",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/197"
+  },
+  {
+    "cardId": "ja-sv2a-198",
+    "sourceCardId": "SV2a-198",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "198",
+    "name": "ナナミの手助け",
+    "category": "Trainer",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/198"
+  },
+  {
+    "cardId": "ja-sv2a-199",
+    "sourceCardId": "SV2a-199",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "199",
+    "name": "マサキの転送",
+    "category": "Trainer",
+    "rawRarity": "Ultra Rare",
+    "rarity": "SR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/199"
+  },
+  {
+    "cardId": "ja-sv2a-200",
+    "sourceCardId": "SV2a-200",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "200",
+    "name": "フシギバナex",
+    "category": "Pokemon",
+    "rawRarity": "Special illustration rare",
+    "rarity": "SAR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/200"
+  },
+  {
+    "cardId": "ja-sv2a-201",
+    "sourceCardId": "SV2a-201",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "201",
+    "name": "リザードンex",
+    "category": "Pokemon",
+    "rawRarity": "Special illustration rare",
+    "rarity": "SAR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/201"
+  },
+  {
+    "cardId": "ja-sv2a-202",
+    "sourceCardId": "SV2a-202",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "202",
+    "name": "カメックスex",
+    "category": "Pokemon",
+    "rawRarity": "Special illustration rare",
+    "rarity": "SAR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/202"
+  },
+  {
+    "cardId": "ja-sv2a-203",
+    "sourceCardId": "SV2a-203",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "203",
+    "name": "フーディンex",
+    "category": "Pokemon",
+    "rawRarity": "Special illustration rare",
+    "rarity": "SAR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/203"
+  },
+  {
+    "cardId": "ja-sv2a-204",
+    "sourceCardId": "SV2a-204",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "204",
+    "name": "サンダーex",
+    "category": "Pokemon",
+    "rawRarity": "Special illustration rare",
+    "rarity": "SAR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/204"
+  },
+  {
+    "cardId": "ja-sv2a-205",
+    "sourceCardId": "SV2a-205",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "205",
+    "name": "ミュウex",
+    "category": "Pokemon",
+    "rawRarity": "Special illustration rare",
+    "rarity": "SAR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/205"
+  },
+  {
+    "cardId": "ja-sv2a-206",
+    "sourceCardId": "SV2a-206",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "206",
+    "name": "エリカの招待",
+    "category": "Trainer",
+    "rawRarity": "Special illustration rare",
+    "rarity": "SAR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/206"
+  },
+  {
+    "cardId": "ja-sv2a-207",
+    "sourceCardId": "SV2a-207",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "207",
+    "name": "サカキのカリスマ",
+    "category": "Trainer",
+    "rawRarity": "Special illustration rare",
+    "rarity": "SAR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/207"
+  },
+  {
+    "cardId": "ja-sv2a-208",
+    "sourceCardId": "SV2a-208",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "208",
+    "name": "ミュウex",
+    "category": "Pokemon",
+    "rawRarity": "Mega Hyper Rare",
+    "rarity": "UR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/208"
+  },
+  {
+    "cardId": "ja-sv2a-209",
+    "sourceCardId": "SV2a-209",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "209",
+    "name": "ポケモンいれかえ",
+    "category": "Trainer",
+    "rawRarity": "Mega Hyper Rare",
+    "rarity": "UR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/209"
+  },
+  {
+    "cardId": "ja-sv2a-210",
+    "sourceCardId": "SV2a-210",
+    "setId": "ja-sv2a",
+    "language": "ja",
+    "localId": "210",
+    "name": "基本超エネルギー",
+    "category": "Energy",
+    "rawRarity": "Mega Hyper Rare",
+    "rarity": "UR",
+    "availableVariants": [
+      "holo"
+    ],
+    "imageBaseUrl": "https://assets.tcgdex.net/ja/SV/SV2a/210"
+  }
+]

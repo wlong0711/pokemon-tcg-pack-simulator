@@ -1,0 +1,99 @@
+{
+  "packRuleId": "en-sv03.5-standard",
+  "packId": "en-sv03.5-pack",
+  "mode": "standard",
+  "gameCardsPerPack": 10,
+  "specSource": "official-catalog",
+  "oddsSource": "community-estimate",
+  "oddsMeta": {
+    "sampleSize": 1500,
+    "updatedAt": "2026-12-21",
+    "notes": "Official English Scarlet & Violet—151 10-game-card booster layout (Basic Energy & Code Card not simulated) paired with community-estimated pull rates including rare Demi-God Packs. Not official published rates."
+  },
+  "slots": [
+    {
+      "slotId": "slot-common",
+      "count": 4,
+      "dedupeScope": "card-id",
+      "outcomes": [{ "rarity": "C", "variant": "normal", "weight": 100 }]
+    },
+    {
+      "slotId": "slot-uncommon",
+      "count": 3,
+      "dedupeScope": "card-id",
+      "outcomes": [{ "rarity": "U", "variant": "normal", "weight": 100 }]
+    },
+    {
+      "slotId": "slot-reverse-1",
+      "count": 1,
+      "dedupeScope": "card-and-variant",
+      "outcomes": [
+        { "rarity": "C", "variant": "reverse", "weight": 43.0 },
+        { "rarity": "U", "variant": "reverse", "weight": 40.5 },
+        { "rarity": "R", "variant": "reverse", "weight": 16.5 }
+      ]
+    },
+    {
+      "slotId": "slot-reverse-2",
+      "count": 1,
+      "dedupeScope": "card-and-variant",
+      "outcomes": [
+        { "rarity": "C", "variant": "reverse", "weight": 37.5 },
+        { "rarity": "U", "variant": "reverse", "weight": 35.08 },
+        { "rarity": "R", "variant": "reverse", "weight": 14.0 },
+        { "rarity": "AR", "variant": "holo", "weight": 8.33 },
+        { "rarity": "SAR", "variant": "holo", "weight": 3.13 },
+        { "rarity": "UR", "variant": "holo", "weight": 1.96 }
+      ]
+    },
+    {
+      "slotId": "slot-holo-rare",
+      "count": 1,
+      "dedupeScope": "card-and-variant",
+      "outcomes": [
+        { "rarity": "R", "variant": "holo", "weight": 79.6 },
+        { "rarity": "RR", "variant": "holo", "weight": 13.7 },
+        { "rarity": "SR", "variant": "holo", "weight": 6.7 }
+      ]
+    }
+  ],
+  "godPack": {
+    "chance": 0.0015,
+    "slots": [
+      {
+        "slotId": "god-common",
+        "count": 4,
+        "dedupeScope": "card-id",
+        "outcomes": [{ "rarity": "C", "variant": "normal", "weight": 100 }]
+      },
+      {
+        "slotId": "god-uncommon",
+        "count": 2,
+        "dedupeScope": "card-id",
+        "outcomes": [{ "rarity": "U", "variant": "normal", "weight": 100 }]
+      },
+      {
+        "slotId": "god-reverse",
+        "count": 1,
+        "dedupeScope": "card-and-variant",
+        "outcomes": [
+          { "rarity": "C", "variant": "reverse", "weight": 43.0 },
+          { "rarity": "U", "variant": "reverse", "weight": 40.5 },
+          { "rarity": "R", "variant": "reverse", "weight": 16.5 }
+        ]
+      },
+      {
+        "slotId": "god-ar",
+        "count": 2,
+        "dedupeScope": "card-id",
+        "outcomes": [{ "rarity": "AR", "variant": "holo", "weight": 100 }]
+      },
+      {
+        "slotId": "god-sar",
+        "count": 1,
+        "dedupeScope": "card-id",
+        "outcomes": [{ "rarity": "SAR", "variant": "holo", "weight": 100 }]
+      }
+    ]
+  }
+}

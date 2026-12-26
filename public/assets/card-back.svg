@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 880" role="img" aria-label="Card Back">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#172554" />
+      <stop offset="50%" stop-color="#1e3a8a" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45" />
+      <stop offset="65%" stop-color="#6366f1" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="goldBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde047" />
+      <stop offset="50%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#eab308" />
+    </linearGradient>
+  </defs>
+  <rect width="630" height="880" rx="34" fill="#0b1220" />
+  <rect x="24" y="24" width="582" height="832" rx="24" fill="url(#bg)" stroke="url(#goldBorder)" stroke-width="10" />
+  <rect x="46" y="46" width="538" height="788" rx="16" fill="none" stroke="#93c5fd" stroke-opacity="0.3" stroke-width="3" stroke-dasharray="10 8" />
+  <circle cx="315" cy="440" r="240" fill="url(#glow)" />
+  <g transform="translate(315, 440)" fill="none" stroke-linecap="round">
+    <circle r="142" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="4" />
+    <circle r="112" stroke="url(#goldBorder)" stroke-width="8" />
+    <polygon points="0,-96 26,-26 96,0 26,26 0,96 -26,26 -96,0 -26,-26" fill="#38bdf8" fill-opacity="0.18" stroke="#e0f2fe" stroke-width="4" />
+    <circle r="28" fill="#0f172a" stroke="#fde047" stroke-width="6" />
+    <circle r="10" fill="#38bdf8" />
+  </g>
+  <text x="315" y="138" text-anchor="middle" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="24" font-weight="700" letter-spacing="6">PACK SIMULATOR</text>
+  <text x="315" y="760" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="18" font-weight="600" letter-spacing="4">UNOFFICIAL FAN EDITION</text>
+</svg>

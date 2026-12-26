@@ -1,0 +1,87 @@
+{
+  "packRuleId": "ja-sv2a-standard",
+  "packId": "ja-sv2a-pack",
+  "mode": "standard",
+  "gameCardsPerPack": 7,
+  "specSource": "official-catalog",
+  "oddsSource": "community-estimate",
+  "oddsMeta": {
+    "sampleSize": 1200,
+    "updatedAt": "2026-12-21",
+    "notes": "Official 7-card Japanese Pokémon Card 151 structure paired with community-estimated odds (~1 Master Ball Mirror, 3 AR, 4 RR, and ~1.2 SR/SAR/UR per 20-pack box, plus rare God Pack). Not official published rates."
+  },
+  "slots": [
+    {
+      "slotId": "slot-common",
+      "count": 3,
+      "dedupeScope": "card-id",
+      "outcomes": [{ "rarity": "C", "variant": "normal", "weight": 100 }]
+    },
+    {
+      "slotId": "slot-uncommon",
+      "count": 1,
+      "dedupeScope": "card-id",
+      "outcomes": [{ "rarity": "U", "variant": "normal", "weight": 100 }]
+    },
+    {
+      "slotId": "slot-uncommon-or-ar",
+      "count": 1,
+      "dedupeScope": "card-id",
+      "outcomes": [
+        { "rarity": "U", "variant": "normal", "weight": 85 },
+        { "rarity": "AR", "variant": "holo", "weight": 15 }
+      ]
+    },
+    {
+      "slotId": "slot-ball-mirror",
+      "count": 1,
+      "dedupeScope": "card-and-variant",
+      "outcomes": [
+        { "rarity": "C", "variant": "reverse_pokeball", "weight": 41.0 },
+        { "rarity": "U", "variant": "reverse_pokeball", "weight": 38.5 },
+        { "rarity": "R", "variant": "reverse_pokeball", "weight": 15.5 },
+        { "rarity": "C", "variant": "reverse_masterball", "weight": 2.15 },
+        { "rarity": "U", "variant": "reverse_masterball", "weight": 2.03 },
+        { "rarity": "R", "variant": "reverse_masterball", "weight": 0.82 }
+      ]
+    },
+    {
+      "slotId": "slot-holo-hit",
+      "count": 1,
+      "dedupeScope": "card-and-variant",
+      "outcomes": [
+        { "rarity": "R", "variant": "holo", "weight": 74.0 },
+        { "rarity": "RR", "variant": "holo", "weight": 20.0 },
+        { "rarity": "SR", "variant": "holo", "weight": 3.75 },
+        { "rarity": "SAR", "variant": "holo", "weight": 1.5 },
+        { "rarity": "UR", "variant": "holo", "weight": 0.75 }
+      ]
+    }
+  ],
+  "godPack": {
+    "chance": 0.0014,
+    "slots": [
+      {
+        "slotId": "god-ar",
+        "count": 4,
+        "dedupeScope": "card-id",
+        "outcomes": [{ "rarity": "AR", "variant": "holo", "weight": 100 }]
+      },
+      {
+        "slotId": "god-sar",
+        "count": 2,
+        "dedupeScope": "card-id",
+        "outcomes": [{ "rarity": "SAR", "variant": "holo", "weight": 100 }]
+      },
+      {
+        "slotId": "god-sr-ur",
+        "count": 1,
+        "dedupeScope": "card-id",
+        "outcomes": [
+          { "rarity": "SR", "variant": "holo", "weight": 80 },
+          { "rarity": "UR", "variant": "holo", "weight": 20 }
+        ]
+      }
+    ]
+  }
+}

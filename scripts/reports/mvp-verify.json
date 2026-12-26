@@ -1,0 +1,373 @@
+{
+  "verifiedAt": "2026-12-26T06:00:06.515Z",
+  "durationMs": 75533,
+  "dataSource": "tcgdex-rest-v2",
+  "totalSets": 6,
+  "totalCards": 1073,
+  "summary": {
+    "allPassed": true,
+    "unknownVariantCount": 0,
+    "zeroVariantCards": 0,
+    "highWebpOk": 1072,
+    "highPngFallbackOk": 1,
+    "highResolvedOk": 1073,
+    "lowWebpOk": 1073,
+    "lowPngFallbackOk": 0,
+    "lowResolvedOk": 1073,
+    "pngFallbackCards": [
+      {
+        "cardId": "en-sv03.5-163",
+        "sourceCardId": "sv03.5-163",
+        "quality": "high",
+        "webpStatus": 404,
+        "resolvedUrl": "https://assets.tcgdex.net/en/sv/sv03.5/163/high.png"
+      }
+    ],
+    "failedImageCount": 0,
+    "failedImages": []
+  },
+  "sets": [
+    {
+      "setId": "ja-sv9",
+      "sourceSetId": "SV9",
+      "language": "ja",
+      "name": "バトルパートナーズ",
+      "releaseDate": "2025-01-24",
+      "cardCount": 132,
+      "officialCount": 100,
+      "totalCount": 132,
+      "rarityDistribution": {
+        "Common -> C": 48,
+        "Uncommon -> U": 34,
+        "Rare -> R": 10,
+        "Double rare -> RR": 8,
+        "Illustration rare -> AR": 12,
+        "Ultra Rare -> SR": 11,
+        "Special illustration rare -> SAR": 6,
+        "Secret Rare -> UR": 3
+      },
+      "categoryDistribution": {
+        "Pokemon": 115,
+        "Trainer": 15,
+        "Energy": 2
+      },
+      "variantAudit": {
+        "totalVariantEntries": 132,
+        "allowedCount": 132,
+        "ignoredCount": 0,
+        "unknownVariantCount": 0,
+        "zeroVariantCards": 0,
+        "zeroVariantCardIds": [],
+        "allowedByVariant": {
+          "normal": 82,
+          "holo": 50
+        },
+        "ignoredByReason": {},
+        "unknownSamples": []
+      },
+      "imageAudit": {
+        "totalChecked": 132,
+        "highWebpOk": 132,
+        "highPngFallbackOk": 0,
+        "highResolvedOk": 132,
+        "lowWebpOk": 132,
+        "lowPngFallbackOk": 0,
+        "lowResolvedOk": 132,
+        "logoWebpOk": null,
+        "pngFallbackCards": [],
+        "failures": []
+      }
+    },
+    {
+      "setId": "ja-sv9a",
+      "sourceSetId": "SV9a",
+      "language": "ja",
+      "name": "熱風のアリーナ",
+      "releaseDate": "2025-03-14",
+      "cardCount": 92,
+      "officialCount": 63,
+      "totalCount": 92,
+      "rarityDistribution": {
+        "Uncommon -> U": 21,
+        "Common -> C": 28,
+        "Double rare -> RR": 6,
+        "Rare -> R": 8,
+        "Illustration rare -> AR": 12,
+        "Ultra Rare -> SR": 9,
+        "Special illustration rare -> SAR": 5,
+        "Secret Rare -> UR": 3
+      },
+      "categoryDistribution": {
+        "Pokemon": 79,
+        "Trainer": 13
+      },
+      "variantAudit": {
+        "totalVariantEntries": 92,
+        "allowedCount": 92,
+        "ignoredCount": 0,
+        "unknownVariantCount": 0,
+        "zeroVariantCards": 0,
+        "zeroVariantCardIds": [],
+        "allowedByVariant": {
+          "normal": 49,
+          "holo": 43
+        },
+        "ignoredByReason": {},
+        "unknownSamples": []
+      },
+      "imageAudit": {
+        "totalChecked": 92,
+        "highWebpOk": 92,
+        "highPngFallbackOk": 0,
+        "highResolvedOk": 92,
+        "lowWebpOk": 92,
+        "lowPngFallbackOk": 0,
+        "lowResolvedOk": 92,
+        "logoWebpOk": null,
+        "pngFallbackCards": [],
+        "failures": []
+      }
+    },
+    {
+      "setId": "ja-sv2a",
+      "sourceSetId": "SV2a",
+      "language": "ja",
+      "name": "ポケモンカード151",
+      "releaseDate": "2023-06-16",
+      "cardCount": 210,
+      "officialCount": 165,
+      "totalCount": 210,
+      "rarityDistribution": {
+        "Common -> C": 66,
+        "Uncommon -> U": 62,
+        "Double rare -> RR": 12,
+        "Rare -> R": 25,
+        "Illustration rare -> AR": 18,
+        "Ultra Rare -> SR": 16,
+        "Special illustration rare -> SAR": 8,
+        "Mega Hyper Rare -> UR": 3
+      },
+      "categoryDistribution": {
+        "Pokemon": 188,
+        "Trainer": 21,
+        "Energy": 1
+      },
+      "variantAudit": {
+        "totalVariantEntries": 516,
+        "allowedCount": 516,
+        "ignoredCount": 0,
+        "unknownVariantCount": 0,
+        "zeroVariantCards": 0,
+        "zeroVariantCardIds": [],
+        "allowedByVariant": {
+          "normal": 128,
+          "reverse_pokeball": 153,
+          "reverse_masterball": 153,
+          "holo": 82
+        },
+        "ignoredByReason": {},
+        "unknownSamples": []
+      },
+      "imageAudit": {
+        "totalChecked": 210,
+        "highWebpOk": 210,
+        "highPngFallbackOk": 0,
+        "highResolvedOk": 210,
+        "lowWebpOk": 210,
+        "lowPngFallbackOk": 0,
+        "lowResolvedOk": 210,
+        "logoWebpOk": null,
+        "pngFallbackCards": [],
+        "failures": []
+      }
+    },
+    {
+      "setId": "en-sv08",
+      "sourceSetId": "sv08",
+      "language": "en",
+      "name": "Surging Sparks",
+      "releaseDate": "2024-11-08",
+      "cardCount": 252,
+      "officialCount": 191,
+      "totalCount": 252,
+      "rarityDistribution": {
+        "Common -> C": 88,
+        "Uncommon -> U": 61,
+        "Double rare -> RR": 18,
+        "Rare -> R": 16,
+        "ACE SPEC Rare -> ACE": 8,
+        "Illustration rare -> AR": 23,
+        "Ultra Rare -> SR": 21,
+        "Special illustration rare -> SAR": 11,
+        "Hyper rare -> UR": 6
+      },
+      "categoryDistribution": {
+        "Pokemon": 207,
+        "Trainer": 43,
+        "Energy": 2
+      },
+      "variantAudit": {
+        "totalVariantEntries": 453,
+        "allowedCount": 417,
+        "ignoredCount": 36,
+        "unknownVariantCount": 0,
+        "zeroVariantCards": 0,
+        "zeroVariantCardIds": [],
+        "allowedByVariant": {
+          "normal": 149,
+          "reverse": 165,
+          "holo": 103
+        },
+        "ignoredByReason": {
+          "Preconstructed deck non-holo Rare (not pullable in booster packs)": 3,
+          "Blister/collection box cosmos foil promo": 5,
+          "Stamped promotional variant": 11,
+          "Stamped promotional holo variant": 14,
+          "Oversized jumbo promotional card": 3
+        },
+        "unknownSamples": []
+      },
+      "imageAudit": {
+        "totalChecked": 252,
+        "highWebpOk": 252,
+        "highPngFallbackOk": 0,
+        "highResolvedOk": 252,
+        "lowWebpOk": 252,
+        "lowPngFallbackOk": 0,
+        "lowResolvedOk": 252,
+        "logoWebpOk": true,
+        "pngFallbackCards": [],
+        "failures": []
+      }
+    },
+    {
+      "setId": "en-sv08.5",
+      "sourceSetId": "sv08.5",
+      "language": "en",
+      "name": "Prismatic Evolutions",
+      "releaseDate": "2025-01-17",
+      "cardCount": 180,
+      "officialCount": 131,
+      "totalCount": 180,
+      "rarityDistribution": {
+        "Common -> C": 46,
+        "Uncommon -> U": 33,
+        "Rare -> R": 21,
+        "Double rare -> RR": 25,
+        "ACE SPEC Rare -> ACE": 6,
+        "Ultra Rare -> SR": 12,
+        "Special illustration rare -> SAR": 32,
+        "Hyper rare -> UR": 5
+      },
+      "categoryDistribution": {
+        "Pokemon": 123,
+        "Trainer": 57
+      },
+      "variantAudit": {
+        "totalVariantEntries": 476,
+        "allowedCount": 447,
+        "ignoredCount": 29,
+        "unknownVariantCount": 0,
+        "zeroVariantCards": 0,
+        "zeroVariantCardIds": [],
+        "allowedByVariant": {
+          "normal": 79,
+          "reverse": 100,
+          "reverse_pokeball": 100,
+          "reverse_masterball": 67,
+          "holo": 101
+        },
+        "ignoredByReason": {
+          "Blister/collection box cosmos holo promo": 8,
+          "Stamped promotional holo variant": 15,
+          "Oversized jumbo holo promo": 3,
+          "Collection box cosmos reverse promo": 1,
+          "Stamped promotional non-holo variant": 1,
+          "Oversized jumbo non-holo promo": 1
+        },
+        "unknownSamples": []
+      },
+      "imageAudit": {
+        "totalChecked": 180,
+        "highWebpOk": 180,
+        "highPngFallbackOk": 0,
+        "highResolvedOk": 180,
+        "lowWebpOk": 180,
+        "lowPngFallbackOk": 0,
+        "lowResolvedOk": 180,
+        "logoWebpOk": true,
+        "pngFallbackCards": [],
+        "failures": []
+      }
+    },
+    {
+      "setId": "en-sv03.5",
+      "sourceSetId": "sv03.5",
+      "language": "en",
+      "name": "151",
+      "releaseDate": "2023-09-22",
+      "cardCount": 207,
+      "officialCount": 165,
+      "totalCount": 207,
+      "rarityDistribution": {
+        "Common -> C": 66,
+        "Uncommon -> U": 62,
+        "Double rare -> RR": 12,
+        "Rare -> R": 25,
+        "Illustration rare -> AR": 16,
+        "Ultra Rare -> SR": 16,
+        "Special illustration rare -> SAR": 7,
+        "Hyper rare -> UR": 3
+      },
+      "categoryDistribution": {
+        "Pokemon": 185,
+        "Trainer": 21,
+        "Energy": 1
+      },
+      "variantAudit": {
+        "totalVariantEntries": 384,
+        "allowedCount": 363,
+        "ignoredCount": 21,
+        "unknownVariantCount": 0,
+        "zeroVariantCards": 0,
+        "zeroVariantCardIds": [],
+        "allowedByVariant": {
+          "normal": 128,
+          "reverse": 153,
+          "holo": 79
+        },
+        "ignoredByReason": {
+          "Stamped promotional variant": 7,
+          "Collection box cosmos reverse promo": 4,
+          "Collection box cosmos holo promo": 5,
+          "Retailer-stamped reverse promo": 1,
+          "Oversized jumbo box promo": 1,
+          "Special collection galaxy foil promo": 1,
+          "Oversized jumbo gold promo": 1,
+          "Ultra-Premium Collection metal card": 1
+        },
+        "unknownSamples": []
+      },
+      "imageAudit": {
+        "totalChecked": 207,
+        "highWebpOk": 206,
+        "highPngFallbackOk": 1,
+        "highResolvedOk": 207,
+        "lowWebpOk": 207,
+        "lowPngFallbackOk": 0,
+        "lowResolvedOk": 207,
+        "logoWebpOk": true,
+        "pngFallbackCards": [
+          {
+            "cardId": "en-sv03.5-163",
+            "sourceCardId": "sv03.5-163",
+            "quality": "high",
+            "webpStatus": 404,
+            "resolvedUrl": "https://assets.tcgdex.net/en/sv/sv03.5/163/high.png"
+          }
+        ],
+        "failures": []
+      }
+    }
+  ]
+}
