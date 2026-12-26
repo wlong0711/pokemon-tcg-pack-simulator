@@ -2,6 +2,9 @@
 
 > **Unofficial Fan Simulator Disclaimer:** This is a free, non-commercial personal fan project built for entertainment only. It is **not** affiliated with, endorsed, sponsored, or approved by Nintendo, Creatures Inc., GAME FREAK inc., or The Pokémon Company. No real money, purchases, or commercial activity are involved. Pack slot structures follow official product specifications, while pull weights are community-estimated approximations (not official published pull rates).
 
+- **Live Demo:** <https://wlong0711.github.io/pokemon-tcg-pack-simulator/>
+- **Full Documentation (EN / 中文):** [docs/DOCUMENTATION.md](./docs/DOCUMENTATION.md)
+
 A pure-frontend **React 19 + Vite + TypeScript + Vitest** simulator for opening realistic Japanese (`ja`) and English (`en`) Pokémon TCG booster packs, sealed booster boxes, and bundles with TCGP-style tear & swipe animations, finish-level collection tracking, pull statistics, and versioned JSON backup/restore.
 
 ## Verified Sets (6 Sets · 1,073 Cards)
