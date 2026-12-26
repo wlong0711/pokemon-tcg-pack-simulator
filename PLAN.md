@@ -607,7 +607,7 @@ export interface BackupPayload {
 
 ### Phase 4 — 部署与后续扩充
 
-- [ ] 按第 12 节确定部署形态（Cloudflare Pages + Access 私有访问，或公开 GitHub Pages）。
+- [x] 按第 12 节确定部署形态（已上线公开 GitHub Pages：<https://wlong0711.github.io/pokemon-tcg-pack-simulator/>）。
 - [x] 配置 CI（`npm test` + `npm run build`）并补全 `README.md` 与 `THIRD_PARTY_NOTICES.md`。
 - [x] 按需扩充储备健康系列（已接入 `EN sv08.5`、`JA SV9a`；超过 20 系列时再评估按系列动态 `import()` 分包或 IndexedDB 缓存）。
 
